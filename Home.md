@@ -6,7 +6,26 @@
 
 > This software is in its very early stage and is not recommended for production
 
-## Key concepts
+## Features and Key Concepts
+
+**Sip server features**
+
+- Proxy
+- Registrar service
+- Location service (In-memory)
+- Rest service
+- Command line tool for admin operations
+- Access to the PSTN using SIP Gateways
+
+**Transport**
+
+- UDP
+- Websocket
+
+**Security**
+
+- Digest SIP User authentication
+- Domain Access Control List (DACL)
 
 <a href="https://github.com/psanders/sip.io"><img src="https://raw.githubusercontent.com/psanders/sip.io/master/signal.png" align="left" hspace="10" vspace="5" width="550"></a>
 
