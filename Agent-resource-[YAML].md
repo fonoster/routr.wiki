@@ -1,13 +1,13 @@
 Agent configuration properties
 
-| Property | Description | Deprecated |
+| Property | Description | Required |
 | --- | --- | --- |
-| apiVersion | Indicates the version of the resource (Not yet implemented)| No |
-| kind | Defines the type of resource | No | 
+| apiVersion | Indicates the version of the resource (Not yet implemented)| Yes |
+| kind | Defines the type of resource | Yes | 
 | metadata.name | Friendly name for the SIP device | No |
-| spec.access.username | Registration username | No |
-| spec.access.secret | Registration secret | No |
-| spec.domains.[*] | Domains or context for this Agent. FQDN is recommended | No |
+| spec.access.username | Registration username | Yes |
+| spec.access.secret | Registration secret | Yes |
+| spec.domains.[*] | Domains or context for this Agent. FQDN is recommended | Yes |
 
 Configuration example
 
