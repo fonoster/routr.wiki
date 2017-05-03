@@ -5,8 +5,8 @@ Configuration properties
 | general.traceLevel | Sets the stacks verbosity level | No |
 | general.tcpPort | TCP Port | No | 
 | general.udpPort | UDP Port | No |
-| general.tlsPort | TLS | No |
-| general.wsPort | TLS | No |
+| general.tlsPort | TLS Port | No |
+| general.wsPort | Websocket Port | No |
 | general.recordRoute | Stay within the signaling path | No |
 | general.addressInfo.[*] | Custom tag with the did information | No | 
 | general.defaultDomainAcl.deny.[*] | Deny incoming traffic from network list | No | 
