@@ -1,5 +1,6 @@
 # Guide
 * [[Home]]
+* [[Installing and Running Sip I/O]]
 * [[General Configuration]]
 * [[Basic Office Setup]]
 * [[Sending and Receiving Calls From the PSTN]]
@@ -8,7 +9,6 @@
 * [[Peer Resource]]
 * [[Gateway Resource]]
 * [[DID Resource]]
-* [[Running the Server]]
 * [[Using the Command Line Tool]]
 * [[Securing the Server]]
 * [[Compatibility Notes]]
