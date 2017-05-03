@@ -1,6 +1,6 @@
 An endpoint is represented by an [[Agent Resource]]. For two Agents to be able to call each other they must be in the same Domain. An Agent may belong to more than one Domain.
 
-Domains can be found at `config/domains.yml`. The example below enables communication between all agents at `Ocean Central Office.`
+Domains can be found at `config/domains.yml` at the root of this project. The example below enables communication between agents at `Ocean Central Office.`
 
 ```yaml
 - apiVersion: v1draft1
