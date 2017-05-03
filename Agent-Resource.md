@@ -1,4 +1,4 @@
-# Agent Resource
+## Agent Resource
 
 | Property | Description | Required |
 | --- | --- | --- |
