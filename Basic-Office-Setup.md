@@ -1,6 +1,6 @@
 Sip endpoints are represented in Sip I/O by Agent Resource. For two Agents to be able to call each other they must be in the same Domain. An Agent may belong to more than one Domain.
 
-Domains can be found at `config/domains.yml`. The example below enables communication between all agents at `Ocean New York.`
+Domains can be found at `config/domains.yml`. The example below enables communication between all agents at `Ocean Central Office.`
 
 ```yaml
 - apiVersion: v1draft1
@@ -9,7 +9,7 @@ Domains can be found at `config/domains.yml`. The example below enables communic
     name: Ocean Central Office
   spec:
     context:
-      domainUri: sip.ny.ocean.com
+      domainUri: sip.ocean.com
 ```
 
 Agents can be configured at `config/agents.yml`. In the following example, SIP signaling is enabled between Agents "John Doe" and "Janie Doe".
