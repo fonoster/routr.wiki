@@ -1,5 +1,7 @@
 **DID Resource**
 
+> This file can be found at 'config/config.yaml' in the root of this project.
+
 | Property | Description | Required |
 | --- | --- | --- |
 | apiVersion | Indicates the version of the resource (Not yet implemented) | Yes |
