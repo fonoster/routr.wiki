@@ -1,6 +1,6 @@
 **Configuration Properties**
 
-> This file can be found at `config/config.yaml`
+> This file can be found at 'config/config.yaml` in the root of this project.
 
 | Property | Description | Deprecated |
 | --- | --- | --- |
