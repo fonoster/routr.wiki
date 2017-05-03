@@ -11,11 +11,11 @@
 **Sip server features**
 
 - Proxy
-- Registrar service
-- Location service (In-memory)
-- Rest service
-- Command line tool for admin operations
-- Access to the PSTN using SIP Gateways
+- Registrar Service
+- Location Service (In-memory)
+- Rest Service
+- Command Line Tool for Admin Operations
+- Access to the PSTN Using SIP Gateways
 
 **Transport**
 
@@ -24,7 +24,7 @@
 
 **Security**
 
-- Digest SIP User authentication
+- Digest SIP User Authentication
 - Domain Access Control List (DACL)
 
 ## Typical Deployment
