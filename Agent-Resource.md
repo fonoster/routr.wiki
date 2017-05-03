@@ -1,4 +1,4 @@
-## Agent Resource
+**Agent Resource**
 
 | Property | Description | Required |
 | --- | --- | --- |
@@ -9,7 +9,7 @@
 | spec.access.secret | Registration secret | Yes |
 | spec.domains.[*] | Domains or context for this Agent. FQDN is recommended | Yes |
 
-## Configuration Example
+**Configuration Example**
 
 ```yaml
 # Peers and Agents can register in Sip I/O location service
