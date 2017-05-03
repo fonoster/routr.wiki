@@ -1,6 +1,6 @@
 **DID Resource**
 
-> This file can be found at 'config/config.yaml' in the root of this project.
+> This file can be found at 'config/dids.yaml' in the root of this project.
 
 | Property | Description | Required |
 | --- | --- | --- |
