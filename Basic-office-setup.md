@@ -34,5 +34,5 @@ Agents can be configured at `config/agents.yml`. In the following example, SIP s
       secret: '1234'
     domains: [sip.ocean.com]
 ```
-> To setup your sip device use information found in `config/agents.yml`. Also, you must use the IP of Sip I/O as the 
-> OUTBOUND PROXY of your sip device.
+> To setup your sip device use information found in `config/agents.yml`. Also, you must use the Host/IP of Sip I/O server as 
+> the OUTBOUND PROXY of your sip device.
