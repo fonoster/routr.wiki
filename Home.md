@@ -4,7 +4,7 @@ Sip I/O is a modern sip proxy, location server, and registrar that aims to be co
 
 It is possible to place SIP entities in the same context by using domains. It also possible to send/receive calls to Public Switched Telephone Network (PSTN) by connecting with a Gateway.
 
-Here is some key concept before you will need to learn:
+Here is some key concept you will need to know:
 
 | Concept | Description |
 | -- | -- |
