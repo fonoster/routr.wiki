@@ -1,4 +1,3 @@
-> This software is in its very early stage and is not recommended for production
 
 Sip I/O is a modern sip proxy, location server, and registrar that aims to be container friendly and easy to use by developers and VoIP implementors. You can use Sip I/O to enable SIP signaling between SIP entities. 
 
@@ -13,3 +12,5 @@ Here is some key concept you will need to know:
 | Peers | Peers are similar than Agents, but they are not bound to a domain. An example of this could be a media server |
 | Gateway | A Gateway is a SIP entity to allows Sip I/O to connect to the PSTN |
 | DID | Routes and translate calls between the PSTN and Sip I/O. |
+
+> This software is in its very early stage and is not recommended for production
