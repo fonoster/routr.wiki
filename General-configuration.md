@@ -1,7 +1,7 @@
 Configuration properties
 
 | Property | Description | Deprecated |
-| --- | --- |
+| --- | --- | --- |
 | general.traceLevel | Sets the stacks verbosity level | No |
 | general.tcpPort | TCP Port | No | 
 | general.udpPort | UDP Port | No |
