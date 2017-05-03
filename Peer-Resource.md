@@ -1,4 +1,4 @@
-Peer configuration properties
+**Peer Resource**
 
 | Property | Description | Required |
 | --- | --- | --- |
@@ -9,7 +9,7 @@ Peer configuration properties
 | spec.access.secret | Registration secret | Yes |
 | spec.host | When set it will be used by the location service  | No |
 
-Configuration example
+Configuration Example
 
 ```yaml
 # Peers and Agents can register in Sip I/O location service
