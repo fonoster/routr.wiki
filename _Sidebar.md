@@ -1,6 +1,6 @@
 # Guide
 * [[Home]]
-* [[Installing and Running Sip I/O]]
+* [[Installing and Running the Server]]
 * [[General Configuration]]
 * [[Basic Office Setup]]
 * [[Sending and Receiving Calls From the PSTN]]
