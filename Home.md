@@ -3,6 +3,8 @@ Sip I/O is a modern sip proxy, location server, and registrar that aims to be co
 
 It is possible to place SIP entities in the same context by using domains. It also possible to send/receive calls to Public Switched Telephone Network (PSTN) by connecting with a Gateway.
 
+> This software is in its very early stage and is not recommended for production
+
 Here is some key concept you will need to know:
 
 | Concept | Description |
@@ -13,4 +15,3 @@ Here is some key concept you will need to know:
 | Gateway | A Gateway is a SIP entity to allows Sip I/O to connect to the PSTN |
 | DID | Routes and translate calls between the PSTN and Sip I/O. |
 
-> This software is in its very early stage and is not recommended for production
