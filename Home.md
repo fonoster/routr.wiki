@@ -6,7 +6,7 @@
 
 > This software is in its very early stage and is not recommended for production
 
-## Features and Key Concepts
+## Features
 
 **Sip server features**
 
@@ -27,13 +27,12 @@
 - Digest SIP User authentication
 - Domain Access Control List (DACL)
 
-## Key Concepts
-
+## Typical Deployment
 **The following image depicts a typical SIP deployment**
-
 
 <a href="https://github.com/psanders/sip.io"><img src="https://raw.githubusercontent.com/psanders/sip.io/master/signal.png" align="left" hspace="10" vspace="5" width="550" style="margin-bottom: 50px"></a>
 
+## Key Concepts
 
 | Concept | Description |
 | -- | -- |
