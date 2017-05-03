@@ -1,4 +1,4 @@
 # My menu
-* [Home][home]
-* [Technical documentation][techdocs]
+* [Home][Home]
+* [Gateway Resource][Gateway Resource]
 * [User manual][usermanual]
