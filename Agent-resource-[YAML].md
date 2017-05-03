@@ -7,7 +7,7 @@ Agent configuration properties
 | metadata.name | Friendly name for the SIP device | No |
 | spec.access.username | Registration username | No |
 | spec.access.secret | Registration secret | No |
-| spec.domains.[*] | Domains or context for this Agent. FQDN is prefereable | No |
+| spec.domains.[*] | Domains or context for this Agent. FQDN is recommended | No |
 
 Configuration example
 
