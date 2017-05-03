@@ -1,4 +1,4 @@
 # Guide
-* [Home][[Home]]
+* [[Home]][Home]
 * [Gateway Resource][Gateway Resource]
 * [User manual][usermanual]
