@@ -2,7 +2,7 @@
 
 > This file can be found at 'config/config.yaml' in the root of this project.
 
-| Property | Description | Deprecated |
+| Property | Description | Required |
 | --- | --- | --- |
 | general.traceLevel | Sets the stacks verbosity level | No |
 | general.tcpPort | TCP Port | No | 
