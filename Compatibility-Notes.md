@@ -1,4 +1,4 @@
-Compatibility notes
+**Compatibility notes**
 
 - Successfully connected with DIDLogic using TCP, UDP and Websocket
 - Incoming calls from DIDLogic to "Telephone"
