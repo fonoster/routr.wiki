@@ -1,4 +1,4 @@
-Domain configuration properties
+**Domain Resource**
 
 | Property | Description | Required |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ Domain configuration properties
 > - 192.168.1.0/255.255.255.0
 > - 192.168.0.1/31
 
-Configuration example
+**Configuration Example**
 
 ```yaml
 - apiVersion: v1draft1
