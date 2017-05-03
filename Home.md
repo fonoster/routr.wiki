@@ -1,8 +1,8 @@
-# Sip I/O: Modern SIP Server
-
 <a href="https://github.com/psanders/sip.io"><img src="https://github.com/psanders/sip.io/blob/master/logo.png" align="left" hspace="10" vspace="2" width="120"></a>
 
 **Sip I/O** is a modern sip proxy, location server, and registrar that aims to be container friendly and easy to use by developers and VoIP implementors. You can use Sip I/O to enable SIP signaling between SIP entities. 
+
+## Features
 
 It is possible to place SIP entities in the same context by using domains. It also possible to send/receive calls to Public Switched Telephone Network (PSTN) by connecting with a Gateway.
 
