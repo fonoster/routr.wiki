@@ -1,0 +1,25 @@
+Peer configuration properties
+
+| Property | Description | Required |
+| --- | --- | --- |
+| apiVersion | Indicates the version of the resource (Not yet implemented) | Yes |
+| kind | Defines the type of resource | Yes | 
+| metadata.name | Friendly name for the SIP device | No |
+| spec.access.username | Registration username | Yes |
+| spec.access.secret | Registration secret | Yes |
+| spec.host | When set it will be used by the location service  | No |
+
+Configuration example
+
+```yaml
+# Peers and Agents can register in Sip I/O location service
+- apiVersion: v1draft1
+  kind: Peer
+  metadata:
+    name: Asteris PBX 13
+  spec:
+    access:
+      username: john
+      secret: '1234'
+    host: yourhost
+```
