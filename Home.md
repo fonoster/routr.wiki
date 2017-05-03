@@ -30,7 +30,7 @@
 ## Typical Deployment
 **The following image depicts a typical SIP deployment**
 
-<a href="https://github.com/psanders/sip.io"><img src="https://raw.githubusercontent.com/psanders/sip.io/master/signal.png" align="left" hspace="10" vspace="5" width="550" style="margin-bottom: 50px"></a>
+<a href="https://github.com/psanders/sip.io"><img src="https://raw.githubusercontent.com/psanders/sip.io/master/signal.png" hspace="10" vspace="5" style="margin-bottom: 50px"></a>
 
 ## Key Concepts
 
