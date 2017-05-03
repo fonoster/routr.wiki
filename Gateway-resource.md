@@ -10,7 +10,7 @@ Gateway configuration properties
 | spec.regService.secret | Secret to register to the Gateway  | Yes |
 | spec.regService.host | Host to register to | Yes |
 | spec.regService.transport | Transport for signaling | No |
-| spec.regService.registries | Additional registries for ingress calls | No |
+| spec.regService.registries.[*] | Additional registries for ingress calls | No |
 
 Configuration example
 
