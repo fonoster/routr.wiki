@@ -1,4 +1,4 @@
-Sip endpoints are represented in Sip I/O as Agents. For two Agents to be able to call each other they must be in the same Domain. An Agent may belong to more than one Domain.
+Sip endpoints are represented in Sip I/O by Agent Resource. For two Agents to be able to call each other they must be in the same Domain. An Agent may belong to more than one Domain.
 
 Domains can be found at `config/domains.yml`. The example below enables communication between all agents at `Ocean New York.`
 
