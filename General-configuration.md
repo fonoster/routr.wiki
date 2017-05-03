@@ -8,9 +8,9 @@ Configuration properties
 | general.tlsPort | TLS | No |
 | general.wsPort | TLS | No |
 | general.recordRoute | Stay within the signaling path | No |
-| general.addressInfo.[*] | Custom that with the did info | No | 
-| general.defaultDomainAcl.deny.[*] | Custom that with the did info | No | 
-| general.defaultDomainAcl.allow.[*] | Custom that with the did info | No | 
+| general.addressInfo.[*] | Custom tag with the did information | No | 
+| general.defaultDomainAcl.deny.[*] | Deny incoming traffic from network list | No | 
+| general.defaultDomainAcl.allow.[*] | Deny incoming traffic from network list | No | 
 | rest.port | Restful service port | No |
 | rest.username | Restful service username | No |
 | rest.password | Restful service password | No |
