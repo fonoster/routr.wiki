@@ -6,10 +6,10 @@ Gateway configuration properties
 | kind | Defines the type of resource | Yes | 
 | metadata.name | Friendly name for the SIP device | No |
 | metadata.ref | Ref to this resource | Yes |
-| spec.regService.username | Username to register to the Gateway | Yes |
-| spec.regService.secret | Secret to register to the Gateway  | Yes |
+| spec.regService.username | Username to register with | Yes |
+| spec.regService.secret | Secret to register with  | Yes |
 | spec.regService.host | Host to register to | Yes |
-| spec.regService.transport | Transport for signaling | No |
+| spec.regService.transport | Protocol for signaling | No |
 | spec.regService.registries.[*] | Additional registries for ingress calls | No |
 
 Configuration example
