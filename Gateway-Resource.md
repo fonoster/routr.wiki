@@ -1,4 +1,4 @@
-Gateway Resource
+**Gateway Resource**
 
 | Property | Description | Required |
 | --- | --- | --- |
