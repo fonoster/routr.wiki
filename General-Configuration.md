@@ -1,5 +1,7 @@
 **Configuration Properties**
 
+> This file can be found at `config/config.yaml`
+
 | Property | Description | Deprecated |
 | --- | --- | --- |
 | general.traceLevel | Sets the stacks verbosity level | No |
