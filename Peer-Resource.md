@@ -9,7 +9,7 @@
 | spec.access.secret | Registration secret | Yes |
 | spec.host | When set it will be used by the location service  | No |
 
-Configuration Example
+**Configuration Example**
 
 ```yaml
 # Peers and Agents can register in Sip I/O location service
