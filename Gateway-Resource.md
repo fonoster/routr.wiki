@@ -12,7 +12,7 @@
 | spec.regService.transport | Protocol for signaling | No |
 | spec.regService.registries.[*] | Additional registries for ingress calls | No |
 
-Configuration Example
+**Configuration Example**
 
 ```yaml
 # Use gateway to register with a Sip Gateways or SBCs and send
