@@ -1,4 +1,4 @@
-Configuration properties
+**Configuration Properties**
 
 | Property | Description | Deprecated |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ Configuration properties
 | rest.password | Restful service password | No |
 | rest.disable | Disable service (Not yet implemented) | No |
 
-Configuration example
+**Configuration Example**
 
 ```yaml
 # This is Sip I/O's general configuration file
