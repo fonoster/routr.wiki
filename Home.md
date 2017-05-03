@@ -8,7 +8,7 @@
 
 ## Key concepts
 
-<a href="https://github.com/psanders/sip.io"><img src="https://raw.githubusercontent.com/psanders/sip.io/master/signal.png" align="left" hspace="10" vspace="5" with="250"></a>
+<a href="https://github.com/psanders/sip.io"><img src="https://raw.githubusercontent.com/psanders/sip.io/master/signal.png" align="left" hspace="10" vspace="5" width="550"></a>
 
 | Concept | Description |
 | -- | -- |
