@@ -11,7 +11,7 @@
 | metadata.geoInfo.city | City of the DID | No |
 | metadata.geoInfo.country | Country of the DID | No |
 | metadata.geoInfo.countryISOCode| Country ISO code for the DID (ie.: US) | No |
-| spec.location.telUri | DID URI available in the location server | Yes |
+| spec.location.telUrl | DID URI available in the location server | Yes |
 | spec.location.aorLink | Address of record of SIP device for call routing | Yes |
 
 **Configuration Example**
@@ -28,6 +28,6 @@
       countryISOCode: US
   spec:
     location:
-      telUri: 'tel:17066041487'
+      telUrl: 'tel:17066041487'
       aorLink: 'sip:john@sip.ocean.com'
 ```
