@@ -9,6 +9,7 @@ Before we start, make sure to see the [[Installing and Running the Server]] sect
 By default **Sip I/O** comes with enough configuration to get you started. Please take a moment to review the files `config/domains.yml` and `config/agents.yml` in the root of server's folder. The `config/agents.yml` has configuration for agents 'john' and 'janie'. Here is how my softphone(Telephone) looks like:
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/telephone_config_1.png" width="400"></a>
+and
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/telephone_config_2.png" width="400"></a>
 
 > Use your the host's IP as the proxy of your sip devices
