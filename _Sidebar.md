@@ -6,3 +6,4 @@
 * [[Using the Command Line Tool]]
 * [[Securing the Server]]
 * [[Compatibility Notes]]
+* [[Tutorial: Connecting Two SIP Devices]]
