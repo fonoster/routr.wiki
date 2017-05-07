@@ -19,8 +19,10 @@
 
 **Transport**
 
+- TCP
 - UDP
 - Websocket
+- TLS (Comming very soon)
 
 **Security**
 
