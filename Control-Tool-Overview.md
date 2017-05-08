@@ -24,7 +24,7 @@ where `COMMAND`, `subcommand` `REF`, and `flags` are:
 
 - `flags`: Specifies optional flags. For example, you can use the --filter to further reduce the output of `get` command.
 
-If you need help, just run `sipioctl help` from the terminal window.
+If you need help, just run `sipioctl --help` from the terminal window.
 
 ```bash
 $ ./sipioctl -h
