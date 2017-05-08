@@ -1,6 +1,6 @@
 > Create, delete, and update are only available in some implementations of the `resources` module.
 
-## Locate a Sip Device
+## Locating Sip Devices
 
 ```
 # Find all sip devices available at the location service
