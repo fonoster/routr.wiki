@@ -4,7 +4,7 @@
 
 Use the following syntax to run `sipioctl` commands from your terminal window:
 
-```bash
+```
 sipioctl COMMAND [REF] [flags]
 ```
 
@@ -14,7 +14,7 @@ where `COMMAND`, `subcommand` `REF`, and `flags` are:
 
 - `subcommand`: Specifies the resource type. Resource types are case-sensitive and you can specify the singular, plural, or abbreviated forms. For example, the following commands produce the same output:
 
-```bash
+```
   $ sipioctl get gateway GW001
   $ sipioctl get gateways GW001
   $ sipioctl get gw GW001
@@ -26,7 +26,7 @@ where `COMMAND`, `subcommand` `REF`, and `flags` are:
 
 If you need help, just run `sipioctl --help` from the terminal window.
 
-```bash
+```
 $ ./sipioctl -h
 usage: sipioctl [-h] COMMAND ...
 sipioctl controls the Sip I/O server
@@ -49,14 +49,14 @@ Use the following set of examples to help you familiarize yourself with running 
 
 `sipioctl locate` or `sipioctl loc` - Locate a sip device registered on the Sip I/O server 
 
-```bash
-// Locate all Sip Devices registed against a Sip I/O server
+```
+// Locate all Sip Devices registered against a Sip I/O server
 $ sipioctl loc
 ```
 
 `sipioctl get` - List one or more resources.
 
-```bash
+```
 // List all dids 
 $ sipioctl get dids
 
@@ -72,14 +72,14 @@ $ sipioctl get agents
 
 `sipioctl create` - create a new resource.
 
-```bash
+```
 // Create a new gateway using file .yaml or yml.
 $ sipioctl create gateway -f new-gateway.yaml
 ```
 
 `sipioctl delete` - delete a resource.
 
-```bash
+```
 // Delete all did for gateway rerence GW0001
 $ sipioctl delete dids --filter '{"gwRef": "GW001"}'
 ```
