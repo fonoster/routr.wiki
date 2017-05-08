@@ -1,21 +1,21 @@
 ## Requirements
 
 - Java 1.9 +
-- Grade
+- Gradle
 - Git (Optional)
 
-See the [README](https://github.com/psanders/sip.io) for an explanation on why we are using JDK9.
+> See the [README](https://github.com/psanders/sip.io/blob/master/README.md) for an explanation on why we are using JDK9.
 
 ## Installation
 
-Assuming that you have git installed on your computer, you can run the following commands to download repository and get the dependencies:
+Assuming that you have git installed on your computer, you can run the following commands to download the repository and get the dependencies:
 
 ```bash
 git clone https://github.com/psanders/sip.io.git
 cd sip.io
 gradle getDeps
 ```
-You may also choose to download as [zip](https://github.com/psanders/sip.io/archive/master.zip) or [tar.gz](https://github.com/psanders/sip.io/archive/master.tar.gz) but you still need to run `gradle getDeps`.
+You may also choose to download the code as [zip](https://github.com/psanders/sip.io/archive/master.zip) or [tar.gz](https://github.com/psanders/sip.io/archive/master.tar.gz) but you still need to run `gradle getDeps`.
 
 ## Configuring your JAVA_HOME
 
@@ -27,8 +27,8 @@ JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk-9.jdk/Contents/Home
 
 ## Running the Server
 
-To start server just run the `./sipio` script in the root of this 
-project. Your output will look like this:
+To start the server just run the `./sipio` script at the root of this 
+project. Your output will look similar to this:
 
 ```bash
 $ ./sipio
