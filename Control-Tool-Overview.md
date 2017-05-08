@@ -77,7 +77,7 @@ $ sipioctl get agents
 $ sipioctl create gateway -f new-gateway.yaml
 ```
 
-`sipioctl delete` - delete a resource
+`sipioctl delete` - delete a resource.
 
 ```bash
 // Delete all did for gateway rerence GW0001
