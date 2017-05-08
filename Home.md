@@ -13,8 +13,6 @@
 - Proxy
 - Registrar Service
 - Location Service (In-memory)
-- Rest Service
-- Command Line Tool for Admin Operations
 - Access to the PSTN Using SIP Gateways
 
 **Transport**
@@ -28,6 +26,11 @@
 
 - Digest SIP User Authentication
 - Domain Access Control List (DACL)
+
+**Other**
+
+- Rest Service
+- Command Line Tool for Admin Operations
 
 ## Typical Deployment
 **The following image depicts a typical SIP deployment**
