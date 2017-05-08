@@ -1,16 +1,18 @@
-> Create, delete and update is only available in some implementations of the `resources` module.
+> Create, delete, and update are only available in some implementations of the `resources` module.
 
 ## Locate a Sip Device
 
 ```
-$ sipioctl locate  # This list will not include did-ingress-routes or domain-egress-routes
+# Find all sip devices available at the location service
+$ sipioctl locate                                       # This list will not include did-ingress-routes or domain-egress-routes
 ```
 
 ## Creating Resources
 
 ```
-# Get DIDs
+# Create new peers and agents
 $ sipioctl create peer -f asterisk.yaml                 # Create peer in file asterisk.yaml
+$ sipioctl create agents -f agents-list.yaml            # Create peer in file agents-list.yaml
 ```
 
 ## Updating Resources
