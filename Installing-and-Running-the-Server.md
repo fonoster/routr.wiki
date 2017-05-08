@@ -15,7 +15,7 @@ git clone https://github.com/psanders/sip.io.git
 cd sip.io
 gradle getDeps
 ```
-You may also choose to download as [zip](https://github.com/psanders/sip.io/archive/master.zip) or [tar.gz](https://github.com/psanders/sip.io/archive/master.tar.gz).
+You may also choose to download as [zip](https://github.com/psanders/sip.io/archive/master.zip) or [tar.gz](https://github.com/psanders/sip.io/archive/master.tar.gz) but you still need to run `gradle getDeps`.
 
 ## Configuring your JAVA_HOME
 
