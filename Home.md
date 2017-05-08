@@ -33,7 +33,7 @@
 - Command Line Tool for Admin Operations
 
 ## Typical Deployment
-**The following image depicts a typical SIP deployment**
+**The following image depicts a typical SIP deployment with Sip I/O**
 
 <a href="https://github.com/psanders/sip.io"><img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/signal.png" hspace="10" vspace="5" style="margin-bottom: 50px"></a>
 
