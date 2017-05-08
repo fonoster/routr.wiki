@@ -8,7 +8,7 @@ Use the following syntax to run `sipioctl` commands from your terminal window:
 sipioctl COMMAND [REF] [flags]
 ```
 
-where `COMMAND`, [subcommand] `REF`, and `flags` are:
+where `COMMAND`, `subcommand` `REF`, and `flags` are:
 
 - `COMMAND`: Specifies the operation that you want to perform on one or more resources, for example create, get, delete, locate(loc).
 
