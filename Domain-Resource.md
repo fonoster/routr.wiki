@@ -10,8 +10,8 @@
 | spec.context.domainUri | Domain URI. FQDN is recomended | Yes |
 | spec.context.egressPolicy.rule | Regular expression indicating when a call will be routed via $didRef | No |
 | spec.context.egressPolicy.didRef | Reference to the DID that will route the clal | No |
-| spec.context.accessControlList.allow.[*] | Traffic allow for Network in list | No |
-| spec.context.accessControlList.deny.[*] | Traffic disabled for Network in list| No |
+| spec.context.accessControlList.allow[*] | Traffic allow for Network in list | No |
+| spec.context.accessControlList.deny[*] | Traffic disabled for Network in list| No |
 
 > Access Control List
 > Rules may be in CIDR, IP/Mask, or single IP format. Example

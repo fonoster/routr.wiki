@@ -12,7 +12,7 @@
 | spec.regService.secret | Secret to register with  | Yes |
 | spec.regService.host | Host to register to | Yes |
 | spec.regService.transport | Protocol for signaling | No |
-| spec.regService.registries.[*] | Additional registries for ingress calls | No |
+| spec.regService.registries[*] | Additional registries for ingress calls | No |
 
 **Configuration Example**
 
