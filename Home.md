@@ -8,7 +8,7 @@
 
 ## Features
 
-**Sip server features**
+**Sip Server Features**
 
 - Proxy
 - Registrar Service
@@ -37,13 +37,13 @@ The following image depicts a typical SIP deployment with **Sip I/O**
 
 <a href="https://github.com/psanders/sip.io"><img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/signal.png" hspace="10" vspace="5" style="margin-bottom: 50px"></a>
 
-## Key Concepts
+## Some Key Concepts
 
 | Concept | Description |
 | -- | -- |
-| Agents | Agents represent SIP endpoints such as softphones and IP phones |
+| Agents  | Agents represent SIP endpoints such as softphones and IP phones |
 | Domains | Use Domains to place Agents withing the same context |
-| Peers | Peers are similar than Agents, but they are not bound to a domain (ie.: a media server) |
+| Peers   | Peers are similar than Agents, but they are not bound to a Domain (ie.: a media server) |
 | Gateway | A Gateway is a SIP entity that allows Sip I/O to connect to the PSTN |
-| DID | Routes and translate calls between the PSTN and Sip I/O. |
+| DID     | Routes and translate calls between the PSTN and Sip I/O. |
 
