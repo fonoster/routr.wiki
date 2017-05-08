@@ -2,7 +2,7 @@
 * [[Installing and Running the Server]]
 * [[Configuration Files]]
 * [[Intradomain Communication]]
-* [[Sending Calls to the PSTN]]
+* [[Egress Policy for Domains]]
 * [[Receiving Calls from the PSTN]]
 * [[Control Tool Overview]]
 * [[Control Tool Cheatsheet]]
