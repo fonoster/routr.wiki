@@ -7,4 +7,4 @@
 * [[Control Tool Cheatsheet]]
 * [[Securing the Server]]
 * [[Compatibility Notes]]
-* [[Tutorial: Connecting Two SIP Devices]]
+* [[Tutorial: Tutorial: Simple Call Setup]]
