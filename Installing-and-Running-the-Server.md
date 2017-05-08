@@ -19,7 +19,7 @@ You may also choose to download as [zip](https://github.com/psanders/sip.io/arch
 
 ## Configuring your JAVA_HOME
 
-Chances are that you don’t want to have the JDK9 as default Java Development Kit. In such case, just find and uncomment the JAVA_HOME variable in `./sipio` and `./sipioctl` at the root of this project, and change the variable to reflect your configuration. It looks like this:
+Chances are that you don’t want to have the JDK9 as default Java Development Kit. In such case, just find and uncomment the JAVA_HOME variable in `./sipio` and `./sipioctl` at the root of this project, and change the variable to reflect your configuration. It will look similar to this:
 
 ```bash
 JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk-9.jdk/Contents/Home
