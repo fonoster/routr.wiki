@@ -3,7 +3,7 @@
 * [[Configuration Files]]
 * [[Intradomain Communication]]
 * [[Sending and Receiving Calls From the PSTN]]
-* [[Using the Command Line Tool]]
+* [[Command Line Tool - Cheatsheet]]
 * [[Securing the Server]]
 * [[Compatibility Notes]]
 * [[Tutorial: Connecting Two SIP Devices]]
