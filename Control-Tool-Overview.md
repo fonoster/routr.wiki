@@ -42,3 +42,44 @@ Find more information at https://github.com/psanders/sip.io
 ```
 
 > **Important**: Some commands (ie.: create, delete) are not available in the default implementation of the `resources` modules. Only persistent implementations will allow such command.
+
+## Examples: Common operations
+
+Use the following set of examples to help you familiarize yourself with running the commonly used `sipioctl` operations:
+
+`sipioctl` locate or `sipioctl` loc - Locate a sip device registered on the Sip I/O server 
+
+```bash
+// Locate all Sip Devices registed against a Sip I/O server
+$ sipioctl loc
+```
+
+`sipioctl` get - List one or more resources.
+
+```bash
+// List all dids 
+$ sipioctl get dids
+
+// List all dids that belong to gateway reference GW0001
+$ sipioctl get dids --filter '{"gwRef":"GW0001"}'
+
+// List gateway with reference GW1213
+$ sipioctl get dids GW1213
+
+// List all agents 
+$ sipioctl get agents
+```
+
+`sipioctl` create - create a new resource.
+
+```bash
+// Create a new gateway using file .yaml or yml.
+$ sipioctl create gateway -f new-gateway.yaml
+```
+
+`sipioctl` delete - delete a resource
+
+```bash
+// Delete all did for gateway rerence GW0001
+$ sipioctl delete dids --filter '{"gwRef": "GW001"}'
+```
