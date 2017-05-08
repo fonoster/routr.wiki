@@ -15,10 +15,6 @@ $ sipioctl create peer -f asterisk.yaml                 # Create peer in file as
 $ sipioctl create agents -f agents-list.yaml            # Create peer in file agents-list.yaml
 ```
 
-## Updating Resources
-
-Comming soon...
-
 ## Finding Resources
 
 ```
@@ -34,8 +30,6 @@ $ sipioctl get agents --domain '{"domain": "default"}'  # List all the agents un
 ```
 
 ## Deleting Resources
-
-```
-# Get DIDs
-$ sipioctl create peer -f asterisk.yaml                 # Create peer in file asterisk.yaml
-```
+Comming soon...
+## Updating Resources
+Comming soon...
