@@ -1,8 +1,8 @@
-**sipioctl** is a command line interface for running commands against a Sip I/O server. This overview covers sipioctl syntax, describes the command operations, and provides common examples. For details about each command, including all the supported flags and subcommands, see the sipioctl reference documentation. This tool is part of Sip I/O installation.
+`sipioctl` is a command line interface for running commands against a Sip I/O server. This overview covers `sipioctl` syntax, describes the command operations, and provides common examples. For details about each command, including all the supported flags and subcommands, see the `sipioctl` reference documentation. This tool is part of Sip I/O installation.
 
 ## Syntax
 
-Use the following syntax to run kubectl commands from your terminal window:
+Use the following syntax to run `sipioctl` commands from your terminal window:
 
 ```bash
 sipioctl COMMAND [REF] [flags]
@@ -40,3 +40,5 @@ Basic Commands:
     reload (rel)         Reload a resource(i.e domains, agents, etc...)
 Find more information at https://github.com/psanders/sip.io
 ```
+
+> Important: Some commands (ie.: create, delete) are not available in the default implementation of the `resources` modules. Only persistent implementations will allow such command.
