@@ -2,7 +2,7 @@
 
 <a href="https://github.com/psanders/sip.io"><img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/logo.png" align="left" hspace="10" vspace="5" width="80" style="margin-right: 20px;"></a>
 
-**Sip I/O** is a lightweight sip proxy, location server, and registrar that aims to be container friendly and easy to use by developers and VoIP implementors. You can use Sip I/O to enable signaling between SIP entities. It is possible to place SIP entities in the same context by using domains. You can route calls from/to the Public Switched Telephone Network (PSTN) by using a Gateway.
+**Sip I/O** is a lightweight sip proxy, location server, and registrar that provides a reliable and scalable SIP infrastructure for telephony carriers, communication service providers, and integrators. Sip I/O also provides with VoIP capabilities that are suitable for the enterprise and personal needs. To learn the basics and get up and running please see the [wiki](https://github.com/psanders/sip.io/wiki/Home). You want to get involve in the development of this project, please contact me at [@twitter](https://twitter.com/sandedro)
 
 > This software is in its very early stage and is not recommended for production
 
