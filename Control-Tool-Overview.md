@@ -20,7 +20,7 @@ where `COMMAND`, `subcommand` `REF`, and `flags` are:
   $ sipioctl get gw GW001
 ```
 
-- `REF`: Specifies the reference to the resource. Names are case-sensitive. If the reference is omitted, details for all resources are displayed, for example `$ sipioctl get agents`.
+- `REF`: Specifies the reference to the resource. References are case-sensitive. If the reference is omitted, details for all resources are displayed, for example `$ sipioctl get agents`.
 
 - `flags`: Specifies optional flags. For example, you can use the --filter to further reduce the output of `get` command.
 
