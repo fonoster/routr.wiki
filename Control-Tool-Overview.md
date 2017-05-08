@@ -41,4 +41,4 @@ Basic Commands:
 Find more information at https://github.com/psanders/sip.io
 ```
 
-> Important: Some commands (ie.: create, delete) are not available in the default implementation of the `resources` modules. Only persistent implementations will allow such command.
+> **Important**: Some commands (ie.: create, delete) are not available in the default implementation of the `resources` modules. Only persistent implementations will allow such command.
