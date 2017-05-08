@@ -6,5 +6,6 @@
 * [[Control Tool Overview]]
 * [[Control Tool Cheatsheet]]
 * [[Securing the Server]]
-* [[Compatibility Notes]]
-* [[Tutorial: Tutorial: Simple Call Setup]]
+* [[Tutorial: Simple Call Setup]]
+* [[Tutorial: Call Setup Using SIP.js]]
+* [[Tutorial: Call Setup Using SIP.js]]
