@@ -47,14 +47,14 @@ Find more information at https://github.com/psanders/sip.io
 
 Use the following set of examples to help you familiarize yourself with running the commonly used `sipioctl` operations:
 
-`sipioctl` locate or `sipioctl` loc - Locate a sip device registered on the Sip I/O server 
+`sipioctl locate` or `sipioctl loc` - Locate a sip device registered on the Sip I/O server 
 
 ```bash
 // Locate all Sip Devices registed against a Sip I/O server
 $ sipioctl loc
 ```
 
-`sipioctl` get - List one or more resources.
+`sipioctl get` - List one or more resources.
 
 ```bash
 // List all dids 
@@ -70,14 +70,14 @@ $ sipioctl get dids GW1213
 $ sipioctl get agents
 ```
 
-`sipioctl` create - create a new resource.
+`sipioctl create` - create a new resource.
 
 ```bash
 // Create a new gateway using file .yaml or yml.
 $ sipioctl create gateway -f new-gateway.yaml
 ```
 
-`sipioctl` delete - delete a resource
+`sipioctl delete` - delete a resource
 
 ```bash
 // Delete all did for gateway rerence GW0001
