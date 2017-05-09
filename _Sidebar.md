@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Installing and Running the Server]]
 * [[Configuration Files]]
-* [[Intradomain Communication]]
+* [[In-Domain Routing]]
 * [[Egress Policy for Domains]]
 * [[Ingress Routing for Domains]]
 * [[Securing the Server]]
