@@ -1,8 +1,8 @@
-_In-Domain Routing_ offers a mechanism for user segmentation. For a small or medium size company a single domain may be sufficient, but for a multinational or an IP telephony service provider, it may not.
+_In-Domain Routing(IDR)_ offers a mechanism for user segmentation. For a small or medium size company a single domain may be sufficient, but for a multinational or an IP telephony service provider, it may not.
 
 For a small company with less than 50 users, you may define a domain `sip.domain.com`. Regardless of how many offices they have, chances are that they still need to communicate with each other, and therefore we keep them in the same domain. Needless to say, that in a company this size you are not going to run out usernames.
 
-A multinational company like _Walmart_ have thousands of stores that operate independently. In such case, you may define a multi-domain setting. For example, you may define the domain `sip.0001.walmart.com` and `sip.0002.walmart.com`, and... you get the idea.
+A multinational company like _Walmart_ have thousands of stores that operate independently. In such case, you will need a multi-domain setting. For example, you may define the domain `sip.0001.walmart.com` and `sip.0002.walmart.com`, and... you get the idea.
 
 ## Double Agents
 
@@ -52,7 +52,7 @@ The following yaml configuration shows a simple setup, involving one Domain and 
     domains: [sip.ocean.com]
 ```
 
-And voila! That's all the configuration you need for intra-domain communication. For calls outside the domain, please see [[Egress Policy for Domains]].
+And voila! That's all the configuration you need for intra-domain communication. For calls outside the domain, see [[Domain Egress Routing]] and to receive calls from the PSTN check [[Domain Ingress Routing]]
 
 > To setup your sip devices use information found in `config/agents.yml`. Also, you must use the Host/IP of Sip I/O server as 
 > the OUTBOUND PROXY of your sip device.
