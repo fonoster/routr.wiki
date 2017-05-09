@@ -1,4 +1,4 @@
-The process of receiving a call from PSTN to a domain is known in **Sip I/O** as _Domain Ingress Routing_ and it is done using Gateway. Gateways are defined in the yaml file `config/gateways.yml`. The following example shows a typical Gateway configuration. 
+The process of receiving a call from PSTN to a domain is known in **Sip I/O** as _Domain Ingress Routing(DIR)_ and it is done using Gateway. Gateways are defined in the yaml file `config/gateways.yml`. The following example shows a typical Gateway configuration. 
 
 ```yaml
 - apiVersion: v1draft1
