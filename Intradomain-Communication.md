@@ -46,7 +46,7 @@ The following yaml configuration shows a simple setup, involving one Domain and 
   metadata:
     name: Janie Doe
   spec:
-    access:
+    credentials:
       username: janie
       secret: '1234'
     domains: [sip.ocean.com]
