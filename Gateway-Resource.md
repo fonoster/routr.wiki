@@ -7,10 +7,10 @@
 | apiVersion | Indicates the version of the resource (Not yet implemented)| Yes |
 | kind | Defines the type of resource | Yes | 
 | metadata.name | Friendly name for the SIP device | No |
-| metadata.ref | Ref to this resource | Yes |
-| spec.regService.username | Username to register with | Yes |
-| spec.regService.secret | Secret to register with  | Yes |
-| spec.regService.host | Host to register to | Yes |
+| metadata.ref | Reference to this resource | Yes |
+| spec.regService.credentials.username | Gateway username | Yes |
+| spec.regService.credentials.secret |  Gateway secret  | Yes |
+| spec.regService.host | Gateway host | Yes |
 | spec.regService.transport | Protocol for signaling | No |
 | spec.regService.registries[*] | Additional registries for ingress calls | No |
 
@@ -26,8 +26,9 @@
     ref:  GW0001
   spec:
     regService:
-      username: '96170'
-      secret: TH9BTbsQcsEpdgpa
+      credentials:
+        username: '96170'
+        secret: TH9BTbsQcsEpdgpa
       host: sip.didlogic.net
       transport: udp
       registries: [sip.nyc.didlogic.net]

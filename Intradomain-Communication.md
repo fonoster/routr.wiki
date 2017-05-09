@@ -1,6 +1,18 @@
-An endpoint is represented by an [[Agent Resource]]. For two Agents to be able to call each other they must be in the same Domain. An Agent may belong to more than one Domain.
+Intra-Domain communication offers a mechanism for user segmentation. For a small or medium size company a single domain may be sufficient, but for a multinational or an IP telephony service provider, it may not.
 
-Domains can be found at `config/domains.yml` at the root of this project. The example below enables communication between agents at `Ocean Central Office.`
+For a small company with less than 50 users, you may define a domain `sip.domain.com`. Regardless of how many offices they have, chances are that they still need to communicate with each other, and therefore we keep them in the same domain. Needless to say, that in a company this size you are not going to run out usernames.
+
+A multinational company like _Walmart_ have thousands of stores that operate independently. In such case, you may define a multi-domain setting. For example, you may define the domain `sip.0001.walmart.com` and `sip.0002.walmart.com`, and... you get the idea.
+
+## Double Agents
+
+Yes, you can have double Agents, or Agents that exist in a multi-domain setup. All you need to do is include the domain in the Agent's `spec.domain[*]` list. Perhaps, could this "double agent" be the operator at a remote office?
+
+## Single Domain Example
+
+The following yaml configuration shows a simple setup, involving one Domain and two Agents:
+
+*Domain configuration*
 
 ```yaml
 - apiVersion: v1draft1
@@ -12,7 +24,7 @@ Domains can be found at `config/domains.yml` at the root of this project. The ex
       domainUri: sip.ocean.com
 ```
 
-Agents can be configured at `config/agents.yml`. In the following example, SIP signaling is enabled between Agents "John Doe" and "Janie Doe".
+*Agents configuration*
 
 ```yaml
 - apiVersion: v1draft1
@@ -20,7 +32,7 @@ Agents can be configured at `config/agents.yml`. In the following example, SIP s
   metadata:
     name: John Doe
   spec:
-    access:
+    credentials:
       username: john
       secret: '1234'
     domains: [sip.ocean.com]
@@ -34,5 +46,8 @@ Agents can be configured at `config/agents.yml`. In the following example, SIP s
       secret: '1234'
     domains: [sip.ocean.com]
 ```
-> To setup your sip device use information found in `config/agents.yml`. Also, you must use the Host/IP of Sip I/O server as 
+
+And voila! That's all the configuration you need for intra-domain communication.
+
+> To setup your sip devices use information found in `config/agents.yml`. Also, you must use the Host/IP of Sip I/O server as 
 > the OUTBOUND PROXY of your sip device.

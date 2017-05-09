@@ -1,4 +1,4 @@
-`sipioctl` is a command line interface for running commands against a Sip I/O server. This overview covers `sipioctl` syntax, describes the command operations, and provides common examples. For details about each command, including all the supported flags and subcommands, see the `sipioctl` reference documentation. This tool is part of Sip I/O installation.
+`sipioctl` is a command line interface for running commands against a **Sip I/O** server. This overview covers `sipioctl` syntax, describes the command operations, and provides common examples. For details about each command, including all the supported flags and subcommands, see the `sipioctl` reference documentation. This tool is part of Sip I/O installation.
 
 ## Syntax
 
@@ -34,10 +34,12 @@ optional arguments:
   -h, --help             show this help message and exit
 Basic Commands:
   COMMAND
-    get                  Display one or many resources
+    create (crea)        Creates a new resource/s using a yaml or yml file
+    get                  List one or many resources
+    update               Updates a resource(ie.: domains, agents, etc...)
+    delete (del)         Removes a resource
     location (loc)       Locate sip devices
     stop                 Stops server
-    reload (rel)         Reload a resource(i.e domains, agents, etc...)
 Find more information at https://github.com/psanders/sip.io
 ```
 

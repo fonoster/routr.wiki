@@ -2,19 +2,17 @@
 
 <a href="https://github.com/psanders/sip.io"><img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/logo.png" align="left" hspace="10" vspace="5" width="80" style="margin-right: 20px;"></a>
 
-**Sip I/O** is a lightweight sip proxy, location server, and registrar that aims to be container friendly and easy to use by developers and VoIP implementors. You can use Sip I/O to enable signaling between SIP entities. It is possible to place SIP entities in the same context by using domains. You can route calls from/to the Public Switched Telephone Network (PSTN) by using a Gateway.
+**Sip I/O** is a lightweight sip proxy, location server, and registrar that provides a reliable and scalable SIP infrastructure for telephony carriers, communication service providers, and integrators. It also provides with capabilities that are suitable for the enterprise and personal needs. To get involve in the development of this project please contact me at [@sandedro](https://twitter.com/sandedro).
 
 > This software is in its very early stage and is not recommended for production
 
 ## Features
 
-**Sip server features**
+**Sip Server Features**
 
 - Proxy
 - Registrar Service
 - Location Service (In-memory)
-- Rest Service
-- Command Line Tool for Admin Operations
 - Access to the PSTN Using SIP Gateways
 
 **Transport**
@@ -29,18 +27,23 @@
 - Digest SIP User Authentication
 - Domain Access Control List (DACL)
 
+**Other**
+
+- Rest Service
+- Command Line Tool for Admin Operations
+
 ## Typical Deployment
-**The following image depicts a typical SIP deployment**
+The following image depicts a typical SIP deployment with **Sip I/O**
 
 <a href="https://github.com/psanders/sip.io"><img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/signal.png" hspace="10" vspace="5" style="margin-bottom: 50px"></a>
 
-## Key Concepts
+## Some Key Concepts
 
 | Concept | Description |
 | -- | -- |
-| Agents | Agents represent SIP endpoints such as softphones and IP phones |
+| Agents  | Agents represent SIP endpoints such as softphones and IP phones |
 | Domains | Use Domains to place Agents withing the same context |
-| Peers | Peers are similar than Agents, but they are not bound to a domain (ie.: a media server) |
+| Peers   | Peers are similar than Agents, but they are not bound to a Domain (ie.: a media server) |
 | Gateway | A Gateway is a SIP entity that allows Sip I/O to connect to the PSTN |
-| DID | Routes and translate calls between the PSTN and Sip I/O. |
+| DID     | Routes and translate calls between the PSTN and Sip I/O. |
 
