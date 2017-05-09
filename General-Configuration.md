@@ -4,7 +4,7 @@
 
 | Property | Description | Required |
 | --- | --- | --- |
-| general.traceLevel | Sets the stacks verbosity level | No |
+| general.traceLevel | Sets the sip stack verbosity level | No |
 | general.tcpPort | TCP Port | No | 
 | general.udpPort | UDP Port | No |
 | general.tlsPort | TLS Port | No |
@@ -12,10 +12,10 @@
 | general.recordRoute | Stay within the signaling path | No |
 | general.addressInfo[*] | Custom tag with the did information | No | 
 | general.defaultDomainAcl.deny[*] | Deny incoming traffic from network list | No | 
-| general.defaultDomainAcl.allow[*] | Deny incoming traffic from network list | No | 
+| general.defaultDomainAcl.allow[*] | Allow incoming traffic from network list | No | 
 | rest.port | Restful service port | No |
 | rest.username | Restful service username | No |
-| rest.password | Restful service password | No |
+| rest.secret | Restful service secret | No |
 | rest.disable | Disable service (Not yet implemented) | No |
 
 **Configuration Example**
@@ -29,6 +29,6 @@ general:
 rest:
   port: 4567
   username: admin
-  password: 1234
+  secret: 1234
   disable: false
 ```
