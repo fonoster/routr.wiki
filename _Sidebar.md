@@ -4,7 +4,6 @@
 * [[Intradomain Communication]]
 * [[Egress Policy for Domains]]
 * [[Receiving Calls from the PSTN]]
-* [[Explained: Location Service]]
 * [[Securing the Server]]
 * [[Securing the Clients]]
 * [[Control Tool Overview]]
