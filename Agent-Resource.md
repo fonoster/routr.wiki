@@ -9,7 +9,7 @@
 | metadata.name | Friendly name for the SIP device | No |
 | spec.credentials.username | Agent's credential username | Yes |
 | spec.credentials.secret | Agent's credential secret | Yes |
-| spec.domains[*] | Context in which this Agent is allowed to communicate. FQDN is recommended | Yes |
+| spec.domains[*] | Context/s in which this Agent is allowed to communicate. FQDN is recommended | Yes |
 
 **Configuration Example**
 
