@@ -12,6 +12,7 @@
 
 - Proxy
 - Registrar Service
+- User Segmentation via Domains
 - Location Service (In-memory)
 - Access to the PSTN Using SIP Gateways
 
