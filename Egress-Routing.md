@@ -1,4 +1,4 @@
-Egress Policy is the way that **Sip I/O** deals with call request to a _callee_ that exist in the Public Switched Telephone Network(PSTN). The Egress Policy consists in a `rule` and a `didRef` and it is defined in the section `spec.context` in Domains resources.
+_Egress Routing_ is the way that **Sip I/O** deals with a call request to a _callee_ that exist in the Public Switched Telephone Network(PSTN) and not in the _callers_ domain. The Egress Policy consists in a `rule` and a `didRef` and it is defined in the section `spec.context` in Domains resources.
 
 The `rule` and `didRef` are defined as follows: 
 
