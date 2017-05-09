@@ -4,4 +4,4 @@ The `rule` and `didRef` are defined as follows:
 
 * `rule` is a regex to match callee in the call request. The location service will resort to this only after search in the callers Domain first.
 
-* `didRef` is the identifier of the DID that will to route the call. This DID must already exist.
+* `didRef` is the identifier of the DID that will to route the call. This DID must already exist and have a parent Gateway.
