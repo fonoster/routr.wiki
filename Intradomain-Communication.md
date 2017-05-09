@@ -52,7 +52,7 @@ The following yaml configuration shows a simple setup, involving one Domain and 
     domains: [sip.ocean.com]
 ```
 
-And voila! That's all the configuration you need for intra-domain communication. For calls outside the domain, please see [[Egress Policy for Domains]]
+And voila! That's all the configuration you need for intra-domain communication. For calls outside the domain, please see [[Egress Policy for Domains]].
 
 > To setup your sip devices use information found in `config/agents.yml`. Also, you must use the Host/IP of Sip I/O server as 
 > the OUTBOUND PROXY of your sip device.
