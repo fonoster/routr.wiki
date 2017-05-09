@@ -3,7 +3,7 @@
 * [[Configuration Files]]
 * [[Intradomain Communication]]
 * [[Egress Policy for Domains]]
-* [[Receiving Calls from the PSTN]]
+* [[Ingress Routing for Domains]]
 * [[Securing the Server]]
 * [[Securing the Clients]]
 * [[Control Tool Overview]]
