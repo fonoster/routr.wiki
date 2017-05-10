@@ -28,7 +28,8 @@ The --filter flag uses [JsonPath](https://github.com/json-path/JsonPath) to perf
 so all you need to add is the path to the property and the filter operators. For example: 
 
 ```
-./sipioctl get dids --filter "metadata.gwRef=='GW0001'"     # This will return all of the dids withing the Gateway GW0001
+# This will return all the DIDs in Gateway 'GW0001'
+./sipioctl get dids --filter "metadata.gwRef=='GW0001'"    
 ```
 
 If you need help, just run `sipioctl --help` from the terminal window.
