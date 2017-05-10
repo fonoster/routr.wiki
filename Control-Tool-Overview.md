@@ -24,6 +24,13 @@ where `COMMAND`, `subcommand` `REF`, and `flags` are:
 
 - `flags`: Specifies optional flags. For example, you can use the --filter to further reduce the output of `get` command.
 
+The --filter flag uses [JsonPath](https://github.com/json-path/JsonPath) to perform the filtering. The root is always '$'
+so all you need to add is the path to the property and the filter operators. For example: 
+
+```
+./sipioctl get dids --filter "metadata.gwRef=='GW0001'"     # This will return all of the dids withing the Gateway GW0001
+```
+
 If you need help, just run `sipioctl --help` from the terminal window.
 
 ```
@@ -63,7 +70,7 @@ $ sipioctl loc
 $ sipioctl get dids
 
 // List all dids that belong to gateway reference GW0001
-$ sipioctl get dids --filter '{"gwRef":"GW0001"}'
+$ sipioctl get dids --filter "metadata.ref=='GW0001'"
 
 // List gateway with reference GW1213
 $ sipioctl get dids GW1213
@@ -83,5 +90,5 @@ $ sipioctl create gateway -f new-gateway.yaml
 
 ```
 // Delete all did for gateway rerence GW0001
-$ sipioctl delete dids --filter '{"gwRef": "GW001"}'
+$ sipioctl delete dids --filter 'metadata.gwRef=='GW0001''
 ```
