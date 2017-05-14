@@ -37,18 +37,22 @@ If you need help, just run `sipioctl --help` from the terminal window.
 ```
 $ ./sipioctl -h
 usage: sipioctl [-h] COMMAND ...
+
 sipioctl controls the Sip I/O server
+
 optional arguments:
   -h, --help             show this help message and exit
+
 Basic Commands:
   COMMAND
-    create (crea)        Creates a new resource/s using a yaml or yml file
-    get                  List one or many resources
-    update               Updates a resource(ie.: domains, agents, etc...)
-    delete (del)         Removes a resource
-    location (loc)       Locate sip devices
-    stop                 Stops server
-Find more information at https://github.com/psanders/sip.io
+    get                  display a list of resources
+    create (crea)        creates new resource(s)
+    apply                apply changes over existing resource(s)
+    delete (del)         delete an existing resource
+    location (loc)       locate sip device(s)
+    stop                 stops server
+
+Find more information at https://github.com/psanders/sip.io/wiki
 ```
 
 > **Important**: Some commands (ie.: create, delete) are not available in the default implementation of the `resources` modules. Only persistent implementations will allow such command.
