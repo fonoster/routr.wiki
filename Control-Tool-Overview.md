@@ -87,13 +87,24 @@ $ sipioctl get agents
 `sipioctl create` - create a new resource.
 
 ```
-// Create a new gateway using file .yaml or yml.
-$ sipioctl create gateway -f new-gateway.yaml
+// Create a new gateway(s) using a .yaml or .yml file
+$ sipioctl create -f new-gateway.yaml
+```
+
+`sipioctl apply` - update an existing resource(s)
+
+```
+// Update an existing resource(s) .yaml or .yml.
+$ sipioctl apply -f new-gateway.yaml
 ```
 
 `sipioctl delete` - delete a resource.
 
 ```
-// Delete all did for gateway rerence GW0001
+// Delete all did for gateway reference GW0001
 $ sipioctl delete dids --filter 'metadata.gwRef=='GW0001''
+
+
+// Delete a single agent
+$ sipioctl del agent john-4354
 ```
