@@ -4,7 +4,7 @@
 
 In this tutorial, we will go over the typical SIP scenario of setting up a call between two sip devices. For simplicity, we will run all the components in a local network.
 
-Before you start this tutorial, I recommend you take a look at section [[Installing and Running the Server]] if you haven't already done so.
+Before you start this tutorial, I recommend you take a look at [[Installing and Running the Server]] if you haven't already done so.
 
 ## Configuration Overview
 
