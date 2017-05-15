@@ -68,7 +68,7 @@ In the advanced section, use the server's IP as your _Registrar Server_ and _Pro
 
 If everything when well we just need to confirm that both softphones have registered correctly. Conveniently you can use the `.sipioctl location` to obtain a list of "online" devices. For the moment don't worry about all the information in the output. What's important is that both `john` and `janie` are present in the location service and therefore can reach each other.
 
-<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/location_service_output.png" width=500>
+<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/location_service_output.png" width=600>
 
 ## Calling John!
 
