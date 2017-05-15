@@ -1,4 +1,4 @@
-## Scenario 
+<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/deeplearning.png"></a>
 
 In this tutorial, we will go over a typical SIP scenario: setting up a call between two sip devices. For simplicity, we will run **Sip I/O** in the local network as well as the two softphones.
 
