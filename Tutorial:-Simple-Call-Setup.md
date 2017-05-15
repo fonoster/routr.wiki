@@ -10,7 +10,7 @@ Before you start this tutorial, I recommend you take a look at [[Installing and 
 
 **Sip I/O** comes with few configuration examples, that will help you start quickly. In this step, we will gather the information we need to setup the sip devices. The files we need for this tutorial are `domains.yml` and `agents.yml` which can be found inside the `config` folder in the root of this project.
 
-The first file we are going to review is `domains.yml`. The file will look very similar to block bellow. Make a mental note of the **_domainUri_** as you will need this to configure your softphone.
+The first file we are going to review is `domains.yml`. The file will look very similar to the block bellow. Make a mental note of the **_domainUri_** as you will need this to configure your softphone.
 
 ```
 - apiVersion: v1draft1
