@@ -1,8 +1,8 @@
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/simple-call-setup.png">
+<br/>
+In this tutorial, we will go over the typical SIP scenario of setting up a call between two sip devices. For simplicity, we will locally run **Sip I/O** as well as the two softphones.
 
-In this tutorial, we will go over a typical SIP scenario: setting up a call between two sip devices. For simplicity, we will run **Sip I/O** in the local network as well as the two softphones.
-
-Before we start, make sure to see the [[Installing and Running the Server]] section if you haven't already done so.
+Before you start this tutorial, make sure to see the [[Installing and Running the Server]] section if you haven't already done so.
 
 ## Register and Verify
 
