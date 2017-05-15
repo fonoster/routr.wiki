@@ -56,23 +56,22 @@ You may find this information on the server's initial output.
 
 ## Configuring the Sofphones
 
-Using the information you gather in the last step start your softphone, and replace accordingly. Start by completing only the required information(_username_, _domain_, _password_):
+> I use "Telephone" for this example. This configuration will change slightly base your softphone or ip-phone. 
+
+Configure your softphone using the information you gather in the last step. Start by completing only the required information: _username_, _domain_, _password_. In the advanced section, use the server's IP as your _Registrar Server_ and _Proxy_. Here is how mine looks like:
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/telephone_config_general.png" width=500>
-
-In the advanced section, use the server's IP as your _Registrar Server_ and _Proxy_. Here is an example:
-
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/telephone_config_advanced.png" width=500>
 
-> For beginners I recommend using the softphone "Telephone" because this to be the easiest to start with. 
+> Make sure to check the box "Use this account" to register your device
 
-If everything when well we just need to confirm that both softphones have registered correctly. Conveniently you can use the `.sipioctl location` to obtain a list of "online" devices. For the moment don't worry about all the information in the output. What's important is that both `john` and `janie` are present in the location service and therefore can reach each other.
+If everything when well we just need to confirm that both softphones have registered correctly. Conveniently you can use the `.sipioctl location` to obtain a list of "online" devices. This may seem like a lot of information. What's relevant here is that both `john` and `janie` are present in the location service and therefore can reach each other.
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/location_service_output.png" width=600>
 
 ## Calling John!
 
-This is a pretty easy step. Just type the device you want to call using the device's uri (ie.: sip:john@sip.oceanc.om), and voilà! 
+This is a pretty easy step. Just type the device you want to call using the device's URI (ie.: `sip:john@sip.ocean.com`), and voilà! The softphone should start ringing. 
 
 ## What’s Next?
 
