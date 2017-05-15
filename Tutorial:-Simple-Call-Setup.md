@@ -2,13 +2,13 @@
 
 ***
 
-In this tutorial, we will go over the typical SIP scenario of setting up a call between two sip devices. For simplicity, we will locally run **Sip I/O** as well as the two softphones.
+In this tutorial, we will go over the typical SIP scenario of setting up a call between two sip devices. For simplicity, we will run all the components in a local network.
 
-Before you start this tutorial, make sure to see the [[Installing and Running the Server]] section if you haven't already done so.
+Before you start this tutorial, I recommend you take a look at section [[Installing and Running the Server]] if you haven't already done so.
 
 ## Configuration Overview
 
-**Sip I/O** comes with few configuration examples, that will help get started quickly for your basic needs. In this step, all we need to do is collect the information we need to setup our sip devices. The files we need for this tutorial are `domains.yml` and `agents.yml` which can be found inside the `config` folder in the root if this project.
+**Sip I/O** comes with few configuration examples, that will help you start quickly. In this step, we will gather the information we need to setup the sip devices. The files we need for this tutorial are `domains.yml` and `agents.yml` which can be found inside the `config` folder in the root of this project.
 
 The first file we are going to review is `domains.yml`. The file will look very similar to block bellow. Make a mental note of the **_domainUri_** as you will need this to configure your softphone.
 
@@ -22,7 +22,7 @@ The first file we are going to review is `domains.yml`. The file will look very 
       domainUri: sip.ocean.com
 ```
 
-The next file is `agents.yml`. In this example, you will find two sets of configurations, one for `Janie` and one for `John`. Again have this information in **_credentials_** section in-hand ready for next step.
+The next file is `agents.yml`. In this example, you will find two sets of configurations. One for `Janie` and one for `John`. Pay close attention to the **credentials** block since it contains the username and secret for both Agents.
 
 ```
 - apiVersion: v1draft1
@@ -45,12 +45,12 @@ The next file is `agents.yml`. In this example, you will find two sets of config
     domains: [sip.ocean.com]
 ```
 
-Another way to see this information is calling the command `./sipioctl get agents` on the console.
+The command `./sipioctl get agents` can be useful if you need to list the Agents you have configure. Feel free to read the [[Control Tool Overview]] and [[Control Tool Cheatsheet]] for more useful commands.
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/get_agents_cmd_output.png" width=500>
 
-The final piece of information that you are going to need, is the _**IP**_ of the interface that the server is listening on. 
-You may find this information on the first few lines of the **Sip I/O** output. Here is an example of the server's output:
+The final piece of information that we are going to need, is the _**IP**_ of the interface that the server is listening on. 
+You may find this information on the server's initial output.
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/server_intial_output.png" width=500>
 
