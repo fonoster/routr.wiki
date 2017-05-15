@@ -8,9 +8,9 @@ Before you start this tutorial, I recommend you take a look at [[Installing and 
 
 ## Configuration Overview
 
-**Sip I/O** comes with few configuration examples, that will help you start quickly. In this step, we will gather the information we need to setup the sip devices. The files we need for this tutorial are `domains.yml` and `agents.yml` which can be found inside the `config` folder in the root of this project.
+**Sip I/O** comes with few configuration examples that will help you start quickly. These configuration examples, will help us gather the information we need to setup the sip devices. The files we need for this tutorial are `domains.yml` and `agents.yml` which can be found inside the `config` folder in the root of this project.
 
-The first file we are going to review is `domains.yml`. The file will look very similar to the block bellow. Make a mental note of the **_domainUri_** as you will need this to configure your softphone.
+The first file we are going to review is `domains.yml`. The configuration will look very similar to the block bellow. Make a mental note of the **_domainUri_** as you will need this to configure your softphone.
 
 ```
 - apiVersion: v1draft1
@@ -45,27 +45,27 @@ The next file is `agents.yml`. In this example, you will find two sets of config
     domains: [sip.ocean.com]
 ```
 
-The command `./sipioctl get agents` can be useful if you need to list the Agents you have configure. Feel free to read the [[Control Tool Overview]] and [[Control Tool Cheatsheet]] for more useful commands.
+The command `./sipioctl get agents` can be useful if you need to list the Agents you have in the system. Feel free to read the [[Control Tool Overview]] and [[Control Tool Cheatsheet]] for more useful commands.
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/get_agents_cmd_output.png" width=500>
 
-The final piece of information that we are going to need, is the _**IP**_ of the interface that the server is listening on. 
+The final piece of information that we need is the _**IP**_ of the interface that the server is listening on. 
 You may find this information on the server's initial output.
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/server_intial_output.png" width=500>
 
-## Configuring the Sofphones
+## Configuring the Softphones
 
-> I use "Telephone" for this example. This configuration will change slightly base your softphone or ip-phone. 
+> I'm using "Telephone" for this example. You might use any softphone you wish, but keep in mind that the configuration will look slightly different.
 
-Configure your softphone using the information you gather in the last step. Start by completing only the required information: _username_, _domain_, _password_. In the advanced section, use the server's IP as your _Registrar Server_ and _Proxy_. Here is how mine looks like:
+Configure your softphone using the information you gather in the last step. Start by completing only the required information: _username_, _domain_, _password_. Also, In the advanced section use the server's IP as your _Registrar Server_ and _Proxy_. Here is how mine looks like:
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/telephone_config_general.png" width=500>
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/telephone_config_advanced.png" width=500>
 
 > Make sure to check the box "Use this account" to register your device
 
-If everything when well we just need to confirm that both softphones have registered correctly. Conveniently you can use the `.sipioctl location` to obtain a list of "online" devices. This may seem like a lot of information. What's relevant here is that both `john` and `janie` are present in the location service and therefore can reach each other.
+If everything went well we just need to confirm that both softphones have registered correctly. Conveniently you can use the `.sipioctl location` to obtain a list of "online" devices. This may seem like a lot of information. But what's relevant here is that both `john` and `janie` are present in the location service and therefore can reach each other.
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/location_service_output.png" width=600>
 
