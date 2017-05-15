@@ -104,7 +104,6 @@ $ sipioctl apply -f new-gateway.yaml
 // Delete all did for gateway reference GW0001
 $ sipioctl delete dids --filter "metadata.gwRef=='GW0001'"
 
-
-// Delete a single agent
+// Delete a single agent (using delete alias)
 $ sipioctl del agent john-4354
 ```
