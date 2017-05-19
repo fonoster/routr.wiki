@@ -1,21 +1,20 @@
 ## Requirements
 
 - Java 1.9 +
-- Gradle
+- Gradle (Optional)
 - Git (Optional)
 
-> See the [README](https://github.com/psanders/sip.io/blob/master/README.md) for an explanation on why we are using JDK9.
+> See the [README](https://github.com/psanders/sipio/blob/master/README.md) for an explanation on why we are using JDK9.
 
 ## Installation
 
 Assuming that you have git installed on your computer, you can run the following commands to download the repository and get the dependencies:
 
 ```bash
-git clone https://github.com/psanders/sip.io.git
-cd sip.io
-gradle getDeps
+git clone https://github.com/psanders/sipio.git
+cd sipio
 ```
-You may also choose to download the code as [zip](https://github.com/psanders/sip.io/archive/master.zip) or [tar.gz](https://github.com/psanders/sip.io/archive/master.tar.gz) but you still need to run `gradle getDeps`.
+You may also choose to download the code as [zip](https://github.com/psanders/sipio/archive/master.zip) or [tar.gz](https://github.com/psanders/sipio/archive/master.tar.gz). If you want to regenerate the uber(fat) jar with the dependencies you need to have Gradle and `gradle shadowJar`.
 
 ## Configuring your JAVA_HOME
 
