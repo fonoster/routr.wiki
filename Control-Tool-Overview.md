@@ -29,7 +29,7 @@ so all you need to add is the path to the property and the filter operators. For
 
 ```
 # This will return all the DIDs in Gateway 'GW0001'
-./sipioctl get dids --filter "metadata.gwRef=='GW0001'"    
+./sipioctl get dids --filter "@.metadata.gwRef=='GW0001'"    
 ```
 
 If you need help, just run `sipioctl --help` from the terminal window.
@@ -75,7 +75,7 @@ $ sipioctl loc
 $ sipioctl get dids
 
 // List all dids that belong to gateway reference GW0001
-$ sipioctl get dids --filter "metadata.ref=='GW0001'"
+$ sipioctl get dids --filter "@.metadata.ref=='GW0001'"
 
 // List gateway with reference GW1213
 $ sipioctl get dids GW1213
@@ -102,7 +102,7 @@ $ sipioctl apply -f new-gateway.yaml
 
 ```
 // Delete all did for gateway reference GW0001
-$ sipioctl delete dids --filter "metadata.gwRef=='GW0001'"
+$ sipioctl delete dids --filter "@.metadata.gwRef=='GW0001'"
 
 // Delete a single agent (using delete alias)
 $ sipioctl del agent john-4354
