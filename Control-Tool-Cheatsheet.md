@@ -4,7 +4,7 @@
 
 ```
 # Find all sip devices available at the location service
-$ sipioctl locate                                       # This list will not include did-ingress-routes or domain-egress-routes
+$ sipioctl location                                     # This list will not include did-ingress-routes or domain-egress-routes
 ```
 
 ## Creating Resources
@@ -19,14 +19,13 @@ $ sipioctl create agents -f agents-list.yaml            # Create peer in file ag
 
 ```
 # Get DIDs
-$ sipioctl get dids                                     # List all available dids
-$ sipioctl get did                                      # List all available dids
-$ sipioctl get did --filter '{"ref":"DID0001"}'         # Shows did with reference 'DID0001'
-$ sipioctl get did --filter '{"gwRef":"GW1232"}'        # Shows did with gateway reference 'GW1232'
+$ sipioctl get dids                                       # List all available dids
+$ sipioctl get did                                        # List all available dids
+$ sipioctl get did --filter "@.metadata.ref=='DID0001'"   # Shows did with reference 'DID0001'
+$ sipioctl get did --filter "@.metadata.gwRef=='GW1232'"  # Shows dids with gateway reference 'GW1232'
 
 # Get agents
 $ sipioctl get agents                                   # List all the agents
-$ sipioctl get agents --domain '{"domain": "default"}'  # List all the agents under 'default' domain
 ```
 
 ## Deleting Resources
