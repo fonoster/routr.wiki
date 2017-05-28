@@ -1,8 +1,8 @@
 ## Requirements
 
 - Java 1.8 +
-- Gradle
-- Npm
+
+> You will also need Gradle and Npm if you wish to build from source 
 
 ## Download Binaries
 
