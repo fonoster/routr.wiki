@@ -4,31 +4,42 @@
 
 ```
 # Find all sip devices available at the location service
-$ sipioctl location                                     # This list will not include did-ingress-routes or domain-egress-routes
+$ sipioctl -- locate                                         # This list will not include did-ingress-routes or domain-egress-routes
 ```
 
 ## Creating Resources
 
 ```
 # Create new peers and agents
-$ sipioctl create peer -f asterisk.yaml                 # Create peer in file asterisk.yaml
-$ sipioctl create agents -f agents-list.yaml            # Create peer in file agents-list.yaml
+$ sipioctl -- create -f asterisk.yaml                        # Create Peer in file asterisk.yaml
+$ sipioctl -- create -f agents-list.yaml                     # Create Agents in file agents-list.yaml
 ```
 
 ## Finding Resources
 
 ```
 # Get DIDs
-$ sipioctl get dids                                       # List all available dids
-$ sipioctl get did                                        # List all available dids
-$ sipioctl get did --filter "@.metadata.ref=='DID0001'"   # Shows did with reference 'DID0001'
-$ sipioctl get did --filter "@.metadata.gwRef=='GW1232'"  # Shows dids with gateway reference 'GW1232'
+$ sipioctl -- get dids                                       # List all available DIDs
+$ sipioctl -- get did                                        # List all available DIDs
+$ sipioctl -- get did --filter "@.metadata.ref=='DID0001'"   # Shows DID with reference 'DID0001'
+$ sipioctl -- get did --filter "@.metadata.gwRef=='GW1232'"  # Shows DIDs with Gateway reference 'GW1232'
 
 # Get agents
-$ sipioctl get agents                                   # List all the agents
+$ sipioctl get agents                                        # List all Agents
 ```
 
 ## Deleting Resources
-Comming soon...
+
+```
+# Delete command by refernce or filter
+$ sipioctl -- delete agent john-3212                           # Delete Agent by reference
+$ sipioctl -- del dids --filter '@.metadata.gwRef=GW0001'      # Delete DIDs using a filter
+```
+
 ## Updating Resources
-Comming soon...
+
+```
+# Create new peers and agents
+$ sipioctl -- apply -f asterisk.yaml                          # Create Peer in file asterisk.yaml
+$ sipioctl -- apply -f agents-list.yaml                       # Create Agents in file agents-list.yaml
+```
