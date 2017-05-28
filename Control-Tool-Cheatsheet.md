@@ -32,14 +32,14 @@ $ sipioctl get agents                                        # List all Agents
 
 ```
 # Delete command by refernce or filter
-$ sipioctl -- delete agent john-3212                           # Delete Agent by reference
-$ sipioctl -- del dids --filter '@.metadata.gwRef=GW0001'      # Delete DIDs using a filter
+$ sipioctl -- delete agent john-3212                         # Delete Agent by reference
+$ sipioctl -- del dids --filter '@.metadata.gwRef=GW0001'    # Delete DIDs using a filter
 ```
 
 ## Updating Resources
 
 ```
 # Create new peers and agents
-$ sipioctl -- apply -f asterisk.yaml                          # Create Peer in file asterisk.yaml
-$ sipioctl -- apply -f agents-list.yaml                       # Create Agents in file agents-list.yaml
+$ sipioctl -- apply -f asterisk.yaml                         # Create Peer in file asterisk.yaml
+$ sipioctl -- apply -f agents-list.yaml                      # Create Agents in file agents-list.yaml
 ```
