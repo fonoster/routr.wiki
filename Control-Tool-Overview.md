@@ -20,7 +20,7 @@ where `COMMAND`, `subcommand` `REF`, and `flags` are:
   $ sipioctl -- get gw GW001
 ```
 
-- `REF`: Specifies the reference to the resource. References are case-sensitive. If the reference is omitted, details for all resources are displayed, for example `$ sipioctl get agents`.
+- `REF`: Specifies the reference to the resource. References are case-sensitive. If the reference is omitted, details for all resources are displayed, for example `$ sipioctl -- get agents`.
 
 - `flags`: Specifies optional flags. For example, you can use the --filter to further reduce the output of `get` command.
 
@@ -32,7 +32,7 @@ so all you need to add is the path to the property and the filter operators. For
 ./sipioctl -- get dids --filter "@.metadata.gwRef=='GW0001'"    
 ```
 
-If you need help, just run `sipioctl --help` from the terminal window.
+If you need help, just run `sipioctl -- --help` from the terminal window.
 
 ```
 $ ./sipioctl -- -h
@@ -65,7 +65,7 @@ Use the following set of examples to help you familiarize yourself with running 
 
 ```
 // Locate all Sip Devices registered against a Sip I/O server
-$ sipioctl loc
+$ sipioctl -- loc
 ```
 
 `sipioctl -- get` - List one or more resources.
@@ -75,7 +75,7 @@ $ sipioctl loc
 $ sipioctl -- get dids
 
 // List all dids that belong to gateway reference GW0001
-$ sipioctl get dids --filter "@.metadata.ref=='GW0001'"
+$ sipioctl -- get dids --filter "@.metadata.ref=='GW0001'"
 
 // List gateway with reference GW1213
 $ sipioctl -- get dids GW1213
