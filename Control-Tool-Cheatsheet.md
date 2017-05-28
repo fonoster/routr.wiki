@@ -39,7 +39,6 @@ $ sipioctl -- del dids --filter '@.metadata.gwRef=GW0001'    # Delete DIDs using
 ## Updating Resources
 
 ```
-# Create new peers and agents
 $ sipioctl -- apply -f asterisk.yaml                         # Create Peer in file asterisk.yaml
 $ sipioctl -- apply -f agents-list.yaml                      # Create Agents in file agents-list.yaml
 ```
