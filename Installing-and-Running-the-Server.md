@@ -19,11 +19,11 @@ npm run pack # this will generate a sipio.$VERSION.tar.gz and sipio.$VERSION.zip
 
 ## Running the Server
 
-To start the server just run the `./sipio.js` script at the root of this 
+To start the server just run the `./sipio` script at the root of this 
 project. Your output will look similar to this:
 
 ```bash
-$ ./sipio.js
+$ ./sipio
 [INFO ] Starting Sip I/O
 [INFO ] Listening on IP **192.168.1.2**        # Take note of this IP since you will need as our OUTBOUND_PROXY
 [INFO ] Starting Restful service on port 4567
