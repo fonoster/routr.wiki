@@ -8,7 +8,7 @@ Before you start this tutorial, I recommend you take a look at [[Installing and 
 
 ## Configuration Overview
 
-**Sip I/O** comes with few configuration examples that will help you start quickly. These configuration examples, will help us gather the information we need to setup the sip devices. The files we need for this tutorial are `domains.yml` and `agents.yml` which can be found inside the `config` folder in the root of this project.
+**Sip I/O** comes with few configuration examples that will help you start quickly. These configuration examples will help us gather the information we need to setup the sip devices. The files we need for this tutorial are `domains.yml` and `agents.yml` which can be found inside the `config` folder in the root of this project.
 
 The first file we are going to review is `domains.yml`. The configuration will look very similar to the block bellow. Make a mental note of the **_domainUri_** as you will need this to configure your softphone.
 
@@ -47,12 +47,12 @@ The next file is `agents.yml`. In this example, you will find two sets of config
 
 The command `./sipioctl -- get agents` can be useful if you need to list the Agents you have in the system. Feel free to read the [[Control Tool Overview]] and [[Control Tool Cheatsheet]] for more useful commands.
 
-<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/get_agents_cmd_output.png" width=500>
+<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/get_agents_cmd_output.png" width=600>
 
 The final piece of information that we need is the _**IP**_ of the interface that the server is listening on. 
 You may find this information on the server's initial output.
 
-<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/server_intial_output.png" width=500>
+<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/server_intial_output.png" width=600>
 
 ## Configuring the Softphones
 
