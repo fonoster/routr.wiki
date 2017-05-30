@@ -45,7 +45,7 @@ The next file is `agents.yml`. In this example, you will find two sets of config
     domains: [sip.ocean.com]
 ```
 
-The command `./sipioctl get agents` can be useful if you need to list the Agents you have in the system. Feel free to read the [[Control Tool Overview]] and [[Control Tool Cheatsheet]] for more useful commands.
+The command `./sipioctl -- get agents` can be useful if you need to list the Agents you have in the system. Feel free to read the [[Control Tool Overview]] and [[Control Tool Cheatsheet]] for more useful commands.
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/get_agents_cmd_output.png" width=500>
 
@@ -65,7 +65,7 @@ Configure your softphone using the information you gather in the last step. Star
 
 > Make sure to check the box "Use this account" to register your device
 
-If everything went well we just need to confirm that both softphones have registered correctly. Conveniently you can use the `.sipioctl location` to obtain a list of "online" devices. This may seem like a lot of information. But what's relevant here is that both `john` and `janie` are present in the location service and therefore can reach each other.
+If everything went well we just need to confirm that both softphones have registered correctly. Conveniently you can use the `.sipioctl -- locate` to obtain a list of "online" devices. This may seem like a lot of information. But what's relevant here is that both `john` and `janie` are present in the location service and therefore can reach each other.
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/location_service_output.png" width=600>
 
