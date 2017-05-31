@@ -18,7 +18,7 @@
 - apiVersion: v1draft1
   kind: Peer
   metadata:
-    name: Asterisk PBX 13
+    name: Media Server
   spec:
     credentials:
       username: john
