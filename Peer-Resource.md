@@ -9,7 +9,7 @@
 | metadata.name | Friendly name for the SIP device | No |
 | spec.credentials.username | Peer's credential username | Yes |
 | spec.credentials.secret | Peer's credential secret | Yes |
-| spec.host | When set it will be used by the location service  | No |
+| spec.device | When set it will be used by the location service  | No |
 
 **Configuration Example**
 
@@ -23,5 +23,5 @@
     credentials:
       username: john
       secret: '1234'
-    host: peerhost      # If is not define the IP address will be use
+    device: peername      # If is not define the IP address will be use
 ```
