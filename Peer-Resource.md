@@ -18,10 +18,12 @@
 - apiVersion: v1draft1
   kind: Peer
   metadata:
-    name: Media Server
+    name: Asterisk (Media Server)
   spec:
     credentials:
-      username: john
-      secret: '1234'
-    device: peername      # If is not define the IP address will be use
+      username: ast
+      secret: 'astsecret'
+    device: astserver      # If is not define the IP address will be use
 ```
+
+This peer can be reached by using `ast@astserver`.
