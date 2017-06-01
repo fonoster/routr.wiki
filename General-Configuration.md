@@ -11,8 +11,8 @@
 | general.wsPort | Websocket Port | No |
 | general.recordRoute | Stay within the signaling path | No |
 | general.addressInfo[*] | Custom tag with the did information | No | 
-| general.defaultDomainAcl.deny[*] | Deny incoming traffic from network list | No | 
-| general.defaultDomainAcl.allow[*] | Allow incoming traffic from network list | No | 
+| general.accessControlList.deny[*] | Deny incoming traffic from network list | No | 
+| general.accessControlList.allow[*] | Allow incoming traffic from network list | No | 
 | rest.port | Restful service port | No |
 | rest.username | Restful service username | No |
 | rest.secret | Restful service secret | No |
