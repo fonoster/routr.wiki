@@ -16,7 +16,7 @@ The process of receiving a call from PSTN to a domain is known in **Sip I/O** as
       registries: [sip.nyc.provider.net]     # This are additional registrars within the providers network
 ```
 
-You also need to define DIDs. Incoming calls from a DID will be routed to an existing Agent using the Address Of Record(AOR). The AOR must be available in the location service at the time of the call or the call will be rejected. 
+You also need to define DIDs. Incoming calls from a DID will be routed to an existing Agent or Peer using the Address Of Record(AOR). The AOR must be available in the location service at the time of the call or the call will be rejected. 
  
 Please examine the following example:
 
@@ -37,3 +37,8 @@ Please examine the following example:
 ```
 
 Easy right? Any incoming call from this Gateway and DID will be routed to "Jhon Doe" @ Ocean New York.
+
+### Routing Rules
+
+As mention before, the path of an inbound PSTN call is determined by the `spec.location` block of a `DID` resource.
+The `aorLink` refers to an Address of Record of an Agent or Peer.
