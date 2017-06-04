@@ -56,3 +56,11 @@ And voila! That's all the configuration you need for intra-domain communication.
 
 > To setup your sip devices use information found in `config/agents.yml`. Also, you must use the Host/IP of Sip I/O server as 
 > the OUTBOUND PROXY of your sip device.
+
+### Routing Boundaries
+
+The following rules apply to In-domain Routing:
+
+- Can only call other Agents in the same domain
+- Can only register with an existing Domain
+- Are not allowed to send a Digest username different the username in the `From-Header`
