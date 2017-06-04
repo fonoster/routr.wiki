@@ -8,4 +8,4 @@ The same is true for Inbound from the PSTN. For example, we can redirect incomin
 
 Agents are not allowed to call Peers. 
 
-> In a future version we will add a `spec.acceptFrom.*` field to permit calls from Domains or specific Agents.
+> A future version of the `Peer resource` will feature a `spec.acceptFrom.*` field to allow calls from Domains or specific Agents.
