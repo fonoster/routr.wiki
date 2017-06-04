@@ -41,4 +41,4 @@ Easy right? Any incoming call from this Gateway and DID will be routed to "Jhon 
 ### Routing Rules
 
 As mention before, the path of an inbound PSTN call is determined by the `spec.location` block of a `DID` resource.
-The `aorLink` refers to an Address of Record of an Agent or Peer.
+The `aorLink` refers to an Address of Record(Agent or Peer) that is available in the `location service`.
