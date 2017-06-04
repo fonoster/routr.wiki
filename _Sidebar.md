@@ -4,7 +4,7 @@
 * [[In-Domain Routing]]
 * [[Domain Ingress Routing]]
 * [[Domain Egress Routing]]
-* [[Peer Egress Routing]]
+* [[Peers Routing]]
 * [[Securing the Server]]
 * [[Securing the Clients]]
 * [[Control Tool Overview]]
