@@ -57,7 +57,7 @@ And voila! That's all the configuration you need for intra-domain communication.
 > To setup your sip devices use information found in `config/agents.yml`. Also, you must use the Host/IP of Sip I/O server as 
 > the OUTBOUND PROXY of your sip device.
 
-### Routing Boundaries
+### Routing Rules
 
 The following rules apply to In-domain Routing:
 
