@@ -8,4 +8,4 @@ The `rule` and `didRef` are defined as follows:
 
 ### Routing Rules 
 
-Agents can only perform outbound calls using the egressPolicy of their own Domains.
+Agents can only perform outbound calls using the `Egress Policy` of their own Domains.
