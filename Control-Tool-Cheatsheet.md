@@ -1,5 +1,12 @@
 > Create, delete, and update are only available in some implementations of the `resources` module.
 
+## Showing the Registry
+
+```
+# Shows all the Gateways that are currently available
+$ sipioctl -- registry                                       # Shows only current registrations. You may use `reg` for short
+```
+
 ## Locating Sip Devices
 
 ```
