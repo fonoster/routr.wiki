@@ -50,6 +50,7 @@ Basic Commands:
     apply                apply changes over existing resource(s)
     delete (del)         delete an existing resource
     location (loc)       locate sip device(s)
+    registry (reg)       shows providers registrations
     stop                 stops server
 
 Find more information at https://github.com/psanders/sipio/wiki
@@ -66,6 +67,13 @@ Use the following set of examples to help you familiarize yourself with running 
 ```
 // Locate all Sip Devices registered against a Sip I/O server
 $ sipioctl -- loc
+```
+
+`sipioctl -- registry` or `sipioctl -- reg` - Shows Gateways current registration
+
+```
+// Shows the registry
+$ sipioctl -- reg
 ```
 
 `sipioctl -- get` - List one or more resources.
