@@ -7,7 +7,7 @@
 * [[Peers Routing]]
 * [[Securing the Server]]
 * [[Securing the Clients]]
-* [[Nat Issues]]
+* [[NAT Issues]]
 * [[Control Tool Overview]]
 * [[Control Tool Cheatsheet]]
 * [[Tutorial: Simple Call Setup]]
