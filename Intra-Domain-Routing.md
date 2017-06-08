@@ -1,4 +1,4 @@
-_In-Domain Routing(IDR)_ offers a mechanism for user segmentation. For a small or medium size company a single domain may be sufficient, but for a multinational or an IP telephony service provider, it may not.
+_Intra-Domain Routing(IDR)_ offers a mechanism for user segmentation. For a small or medium size company a single domain may be sufficient, but for a multinational or an IP telephony service provider, it may not.
 
 For a small company with less than 50 users, you may define a domain `sip.domain.com`. Regardless of how many offices they have, chances are that they still need to communicate with each other, and therefore we keep them in the same domain. Needless to say, that in a company this size you are not going to run out usernames.
 
@@ -59,7 +59,7 @@ And voila! That's all the configuration you need for intra-domain communication.
 
 ### Routing Rules
 
-The following rules apply to In-domain Routing:
+The following rules apply to Intra-Domain Routing:
 
 - Can only call other Agents in the same domain
 - Can only register with an existing Domain

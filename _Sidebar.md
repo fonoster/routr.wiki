@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Installing and Running the Server]]
 * [[Configuration Files]]
-* [[In-Domain Routing]]
+* [[Intra-Domain Routing]]
 * [[Domain Ingress Routing]]
 * [[Domain Egress Routing]]
 * [[Peers Routing]]
