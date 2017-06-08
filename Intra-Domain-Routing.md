@@ -59,7 +59,7 @@ And voila! That's all the configuration you need for intra-domain communication.
 
 ### Routing Rules
 
-The following rules apply to In-domain Routing:
+The following rules apply to Intra-Domain Routing:
 
 - Can only call other Agents in the same domain
 - Can only register with an existing Domain
