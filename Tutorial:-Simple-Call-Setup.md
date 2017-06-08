@@ -22,7 +22,7 @@ The first file we are going to review is `domains.yml`. The configuration will l
       domainUri: sip.ocean.com
 ```
 
-The next file is `agents.yml`. In this example, you will find two sets of configurations. One for `Janie` and one for `John`. Pay close attention to the **credentials** block since it contains the username and secret for both Agents.
+The next file is `agents.yml`. The example file contains two sets of configurations. One for `Janie` and one for `John`. Pay close attention to the **credentials** block since it contains the username and secret for both Agents.
 
 ```
 - apiVersion: v1draft1
