@@ -2,7 +2,7 @@
 
 <a href="https://github.com/psanders/sip.io"><img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/logo.png" align="left" hspace="10" vspace="5" width="80" style="margin-right: 20px;"></a>
 
-**Sip I/O** is a lightweight sip proxy, location server, and registrar that provides a reliable and scalable SIP infrastructure for telephony carriers, communication service providers, and integrators. It also provides with capabilities that are suitable for the enterprise and personal needs. To get involve in the development of this project please contact me at [@sandedro](https://twitter.com/sandedro).
+**Sip I/O** is a lightweight sip proxy, location server, and registrar that provides a reliable and scalable SIP infrastructure for telephony carriers, communication service providers, and integrators. It also provides with capabilities that are suitable for the enterprise and personal needs. To get involved in the development of this project please contact me at [@sandedro](https://twitter.com/sandedro).
 
 > This software is in its very early stage and is not recommended for production
 
@@ -12,7 +12,7 @@
 
 - Proxy
 - Registrar Service
-- User Segmentation via Domains
+- Multi-Tenancy
 - Location Service (In-memory)
 - Access to the PSTN Using SIP Gateways
 
