@@ -2,19 +2,27 @@
 
 ***
 
-In this tutorial, we will configure Asterisk to register with **Sip I/O** as a Peer. We will show how to use Sip I/O to perform all signaling and resource management (Agents, Peers, Gateways, etc) while Asterisk acts as a Media Server. With such configuration, you will greatly simplify the deployment of next telephony service. The following illustration depicts our scenario.
+In this tutorial, we will configure Asterisk to register with **Sip I/O** as a Peer. We will show how to use Sip I/O to take care of the signaling and resource management (Agents, Peers, Gateways, etc.) while Asterisk acts as a Media Server. Such arrangement, you will greatly simplify the deployment of next telephony service. The following illustration depicts our scenario.
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/peering_ilustration.png" width=600 vspace=50>
 
-This tutorial assumes a basic knowledge of Asterisk and recommends a fresh installation of the server. You will also need a running **Sip I/O** server. Please check out the [[Installing and Running the Server]] guide if you need to install **Sip I/O**.
+** Requirements **
 
-> For simplicity, we will run all the components in a local network.
+This tutorial assumes the following:
+
+- You have a SIP phone connected to the same LAN where Sip I/O and Asterisk are in.
+- If using a hardware phone, this can reach Asterisk and Sip I/O and the other way around
+- You have fresh installation of Sip I/O and Asterisk
+
+> Checkout the guide [[Installing and Running the Server]] to install **Sip I/O**.
 
 ## Configuration Overview
 
-The configuration files found in a fresh installation of **Sip I/O** will get you started quickly. We, however, need to make some minor changes to run our scenario.
+With a fresh installation of **Sip I/O** you will have most of the configuration you need to follow this tutorial. We, however, need to make some minor changes to run our scenario.
 
-The first file we will examine is `config/peers.yml`. Make note of the username and secret for the Peer "ast" since we will be using this to configure our Asterisk. Also, search for the field `spec.device` and change it to match the Agents domain name. The file now will look similar to this:
+The first file we will examine and change is `config/peers.yml`. Make note of the username and secret for the Peer "ast" since we will be using this to configure our Asterisk. Also, search for the field `spec.device` and change it to match the Agents domain name(`sip.ocean.com`). The file now will look similar to this:
+
+`config/peers.yml`
 
 ```
 - apiVersion: v1draft1
@@ -32,22 +40,24 @@ Head to the console and run the command `./sipioctl -- get peers` to confirm the
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/get_peers_cmd_output.png" width=600 >
 
-Next, we focus our attention to files `domains.yml` and `agents.yml`. With a fresh installation, we don't need to make any changes to this files. However, you could run `get domains` and `get agents` commands to ensure that both, the Agent and Domain, exist on the server. Your output should look like so:
+Next, we focus our attention to files `domains.yml` and `agents.yml`. With a fresh installation, we don't need to make any changes to this files. However, you could run `get domains` and `get agents` commands to ensure that both, the Agent and the Domain, exist on the server. Your output should look similar to:
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/get_domains_and_agents.png" width=600 >
 
-Use the information in `agents.yml` to configure your softphone. The relevant information is found in `spec.credentials`. Mine looks loke this:
+Use the information in `agents.yml` to configure your SIP phone. The relevant information is found in `spec.credentials`. Mine looks like this:
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/john_telephone_setup_general.png" width=500 >
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/john_telephone_setup_advanced.png" width=500 >
 
-Make the adjustments based on your prefer Softphone. You can verify that your device registered correctly with **Sip I/O** by running the `locate` command:
+> Make the adjustments based on your prefer SIP phone. 
+
+You can verify that your device registered correctly with **Sip I/O** by running the `locate` command:
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/locate_john.png" width=600 >
 
 ## Configuring Asterisk
 
-The first thing we need to configure is the `sip.conf`. After making a backup of your current configuration, change your file to look like this:
+The first thing we need to configure is the `sip.conf`. Backup your configuration and edit the file to reflect the following:
 
 ```
 [general]
@@ -56,7 +66,7 @@ context=default
 register => ast:1234@192.168.1.2:5060/1001    ; This information must match the credentials in `config/peers.yml`
 ```
 
-As per the `extensions.conf` we will configure our extension to play the classic `tt-monkeys` audio. Again, make a backup of this file and replace its content with this:
+We are going to use a very simple dialplan, to play the classic `tt-monkeys` audio. Again, make a backup of your configuration and replace its content with this:
 
 ```
 [default]
@@ -71,7 +81,7 @@ Reload your Asterisk and check the location service. A new device will appear.
 
 ## Calling Asterisk from John's device
 
-If everything when well, we can call `ast@sip.ocean.com` and listen to a nice band of really annoying monkeys :)
+If everything when well, we can call `ast@sip.ocean.com` and listen to a nice band of really annoying monkeys :). 
 
 ## What’s Next?
 
