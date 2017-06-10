@@ -51,14 +51,9 @@ The first thing we need to configure is the `sip.conf`. After making a backup of
 
 ```
 [general]
-tcpenable=yes
 udpbindaddr=0.0.0.0:6060
-tcpbindaddr=0.0.0.0:6060
-srvlookup=yes
 context=default
-dtmfmode=inband
-
-register => ast:1234@192.168.1.2:5060/1001    ; This information should match whats in `config/peers.yml`
+register => ast:1234@192.168.1.2:5060/1001    ; This information must match the credentials in `config/peers.yml`
 ```
 
 As per the `extensions.conf` we will configure our extension to play the classic `tt-monkeys` audio. Again, make a backup of this file and replace its content with this:
@@ -66,8 +61,8 @@ As per the `extensions.conf` we will configure our extension to play the classic
 ```
 [default]
 exten => 1001,1,Answer
-exten => 1001,n,Playbackground(tt-monkeys)
-exten => 1001,n,Hangup
+exten => 1001,n,Playback(tt-monkeys)
+exten => 1001,n,Hangupgup
 ```
 
 Reload your Asterisk and check the location service. A new device will appear.
