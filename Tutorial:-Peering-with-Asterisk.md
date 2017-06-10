@@ -2,11 +2,13 @@
 
 ***
 
-In this tutorial, we will configure Asterisk to register with **Sip I/O** as a Peer. We will show how to use Sip I/O to take care of the signaling and resource management (Agents, Peers, Gateways, etc.) while Asterisk acts as a Media Server. Such arrangement, you will greatly simplify the deployment of next telephony service. The following illustration depicts our scenario.
+This tutorial explores the use case of using Asterisk merely as a Media Server and a more specialized software, like **Sip I/O**, to take care of the signaling and resource management. In other words, Asterisk will be in charge of the IVRs, Voice mail server, Call Recording, etc. While **Sip I/O** deals with connecting Agents, Peers, Gateways, etc.
+
+The following illustration depicts our scenario:
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/peering_ilustration.png" width=600 vspace=50>
 
-** Requirements **
+**Requirements**
 
 This tutorial assumes the following:
 
@@ -81,7 +83,7 @@ Reload your Asterisk and check the location service. A new device will appear.
 
 ## Calling Asterisk from John's device
 
-If everything when well, we can call `ast@sip.ocean.com` and listen to a nice band of really annoying monkeys :). 
+We can now call `ast@sip.ocean.com` and if everything went well listen to a group of really annoying monkeys :). 
 
 ## What’s Next?
 
