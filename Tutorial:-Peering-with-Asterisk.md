@@ -2,9 +2,7 @@
 
 ***
 
-This tutorial explores the use case of using Asterisk merely as a Media Server and a more specialized software, like **Sip I/O**, to take care of the signaling and resource management. In other words, Asterisk will be in charge of the IVRs, Voice mail server, Call Recording, etc. While **Sip I/O** deals with connecting Agents, Peers, Gateways, etc.
-
-The following illustration depicts our scenario:
+This tutorial explores the use case of using Asterisk merely as a Media Server and a more specialized software, like **Sip I/O**, to take care of the signaling and resource management. In other words, Asterisk will be in charge of the IVRs, Voice Mail, Call Recording, etc. While **Sip I/O** deals with connecting Agents, Peers, and Gateways. The following illustration depicts our scenario:
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/peering_ilustration.png" width=600 vspace=50>
 
@@ -14,15 +12,15 @@ This tutorial assumes the following:
 
 - You have a SIP phone connected to the same LAN where Sip I/O and Asterisk are in.
 - If using a hardware phone, this can reach Asterisk and Sip I/O and the other way around
-- You have fresh installation of Sip I/O and Asterisk
+- You have a fresh installation of Sip I/O and Asterisk
 
-> Checkout the guide [[Installing and Running the Server]] to install **Sip I/O**.
+> Checkout the guide [[Installing and Running the Server]] to install **Sip I/O** server.
 
 ## Configuration Overview
 
-With a fresh installation of **Sip I/O** you will have most of the configuration you need to follow this tutorial. We, however, need to make some minor changes to run our scenario.
+With a fresh installation of **Sip I/O** you will have most of the configuration you need to follow this tutorial. We, however, need to make some minor changes to configuration files to run our scenario.
 
-The first file we will examine and change is `config/peers.yml`. Make note of the username and secret for the Peer "ast" since we will be using this to configure our Asterisk. Also, search for the field `spec.device` and change it to match the Agents domain name(`sip.ocean.com`). The file now will look similar to this:
+The first file we will examine and change is `config/peers.yml`. Make note of the username and secret for the Peer "ast" since we will be using this to configure Asterisk. Also, search for the field `spec.device` and change it to match the Agents domain(`sip.ocean.com`). The file now will look similar to this:
 
 `config/peers.yml`
 
@@ -38,11 +36,11 @@ The first file we will examine and change is `config/peers.yml`. Make note of th
       secret: '1234'
 ```
 
-Head to the console and run the command `./sipioctl -- get peers` to confirm the Peer exist. The result should be as follows:
+Head to the console and run the command `./sipioctl -- get peers` to confirm that the Peer exist. The result should be as follows:
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/get_peers_cmd_output.png" width=600 >
 
-Next, we focus our attention to files `domains.yml` and `agents.yml`. With a fresh installation, we don't need to make any changes to this files. However, you could run `get domains` and `get agents` commands to ensure that both, the Agent and the Domain, exist on the server. Your output should look similar to:
+Next, we focus our attention to `domains.yml` and `agents.yml`. With a fresh installation, we don't need to make any changes to this files. However, you could run the commands `get domains` and `get agents` to ensure that both, the Agent and the Domain, exist on the server. Your output should look similar to:
 
 <img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/get_domains_and_agents.png" width=600 >
 
@@ -68,7 +66,7 @@ context=default
 register => ast:1234@192.168.1.2:5060/1001    ; This information must match the credentials in `config/peers.yml`
 ```
 
-We are going to use a very simple dialplan, to play the classic `tt-monkeys` audio. Again, make a backup of your configuration and replace its content with this:
+We are going to use a very simple dialplan to play a sound file. Again, make a backup of your configuration and replace its content with this:
 
 ```
 [default]
