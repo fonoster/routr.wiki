@@ -4,31 +4,36 @@
 
 | Property | Description | Required |
 | --- | --- | --- |
-| general.traceLevel | Sets the sip stack verbosity level | No |
-| general.tcpPort | TCP Port | No | 
-| general.udpPort | UDP Port | No |
-| general.tlsPort | TLS Port | No |
-| general.wsPort | Websocket Port | No |
-| general.recordRoute | Stay within the signaling path | No |
-| general.addressInfo[*] | Custom tag with the did information | No | 
-| general.accessControlList.deny[*] | Deny incoming traffic from network list | No | 
-| general.accessControlList.allow[*] | Allow incoming traffic from network list | No | 
-| rest.port | Restful service port | No |
-| rest.username | Restful service username | No |
-| rest.secret | Restful service secret | No |
-| rest.disable | Disable service (Not yet implemented) | No |
+| apiVersion | Indicates the version of the resource (Not yet implemented) | yes |
+| spec.bindAddr | Default stack IP address  | No | 
+| spec.externAddr | IP address to advertise | No | 
+| spec.recordRoute | Stay within the signaling path | No |
+| spec.addressInfo.[*] | Custom tag with the did information | No | 
+| spec.accessControlList.deny.[*] | Deny incoming traffic from network list | No | 
+| spec.accessControlList.allow.[*] | Allow incoming traffic from network list | No | 
+| spec.services.rest.port | Restful service port | No |
+| spec.services.rest.credentials.username | Restful service username | No |
+| spec.services.rest.credentials.username | Restful service secret | No |
+| spec.transport.bindAddr | Overwrites `spec.bindAddr` for transport entry | No |
+| spec.transport.port | Transport port | Yes |
+| spec.transport.protocol | Valid values are: tcp, udp, tls, sctp, ws, wss | Yes |
+| spec.logging.traceLevel | Verbosity of the sip-stack logging. Default is 0 | No |
 
 **Configuration Example**
 
 ```yaml
-# This is Sip I/O's general configuration file
-general:
-  traceLevel: 10
-  tcpPort: 5060
-  udpPort: 5060
-rest:
-  port: 4567
-  username: admin
-  secret: 1234
-  disable: false
+apiVersion: v1draft1
+metadata:
+  userAgent: Sip I/O v1.0
+spec:
+  transport:
+    - protocol: udp
+      port: 5060
+  services:
+    rest:
+      credentials:
+        username: rest
+        secret: 'KN4k^^f%M]e66f~^'
+  logging:
+    traceLevel: 10
 ```
