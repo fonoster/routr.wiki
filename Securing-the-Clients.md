@@ -110,5 +110,5 @@ keytool -import -keystore keystore.jks -file ocean-signed.cer -alias theCARoot
 keytool -list -v -keystore keystore.jks
 ```
 
-> You might want to remove all the files except for `keystore.jks` and re-test the secure communication with
+> You might want to remove all the files except for `keystore.jks` and re-test the secured communication with
 > your Sip-phone.
