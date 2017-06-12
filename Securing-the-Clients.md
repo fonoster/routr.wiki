@@ -59,7 +59,7 @@ If everything went well you should see a green padlock like the one in the image
 
 ## Dealing with CA Certificates (production)
 
-This is a rather complicated process, but I will try to simplify the steps:
+The following summarizes the steps to generate and chain your certificate:
 
 1. Create a new Keystore
 
