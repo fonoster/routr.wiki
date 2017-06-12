@@ -11,8 +11,8 @@ keytool -genkey -keyalg RSA \
  -noprompt \
  -alias ocean \
  -keystore keystore.jks \
- -storepass password \
- -keypass password \
+ -storepass pass \
+ -keypass pass \
  -validity 365 \
  -keysize 2048 \
  -dname "CN=sip.ocean.com, OU=OSS, O=Ocean Inc, L=Sanford, ST=NC, C=US"
@@ -30,7 +30,7 @@ spec:
   securityContext:
     keyStore: etc/certs/keystore.jks
     trustStore: etc/certs/keystore.jks
-    keyStorePassword: 'password'
+    keyStorePassword: 'pass'
     keyStoreType: 'jks'
     debugging: true                  # Enabled debug only for testing
   transport:
@@ -61,15 +61,24 @@ If everything went well you should see a green padlock like the one in the image
 
 The following summarizes the steps to generate and chain your certificate:
 
+> The files rootCa.pem and rootCa.key are provided to simulate a trusted **Certificate Authority**
+
+Create a new directory and download the following files:
+
+- [rootCa.pem](https://raw.githubusercontent.com/wiki/psanders/sipio/certs/rootCa.pem)
+- [rootCa.key](https://raw.githubusercontent.com/wiki/psanders/sipio/certs/rootCa.key)
+
+Then...
+
 1. Create a new Keystore
 
 ```
 keytool -genkey -keyalg RSA \
  -noprompt \
  -alias ocean \
- -keystore ocean.jks \
- -storepass password \
- -keypass password \
+ -keystore keystore.jks \
+ -storepass pass \
+ -keypass pass \
  -validity 365 \
  -keysize 2048 \
  -dname "CN=sip.ocean.com, OU=OSS, O=Ocean Inc, L=Sanford, ST=NC, C=US"
@@ -78,12 +87,25 @@ keytool -genkey -keyalg RSA \
 2. Generate Your CSR with Your New Keystore 
 
 ```
-keytool -certreq -alias ocean -keyalg RSA -file ocean.csr -keystore ocean.jks
+keytool -certreq -alias ocean -keyalg RSA -file ocean.csr -keystore keystore.jks
 ```
-> This is what you send to your CA
 
-3.  Import the CA certificate into the client Keystore.
+This is what you send to your CA. But for practice purpose we will simulate the process by running the following commands:
 
 ```
-keytool -import -keystore ocean.jks -file ca-certificate.pem.txt -alias theCARoot 
+openssl  x509  -req  -CA rootCA.pem -CAkey rootCA.key -in ocean.csr -out ocean-signed.cer  -days 365  -CAcreateserial
+```
+
+3.  Import the signed certificate into the Keystore.
+
+The Certificate Authority (i.e: Verisign) will send you a signed certificate. To finish the process we just need to add this to our chain:
+
+```
+keytool -import -keystore keystore.jks -file ocean-signed.cer -alias theCARoot 
+```
+
+4. Verify the Chain
+
+```
+keytool -list -v -keystore keystore.jks
 ```
