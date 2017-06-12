@@ -1,8 +1,10 @@
-There are two aspects to securing your Sip phone, signaling, and RTP. 
+Follow this guide to secure the signaling between your Sip-phone and **Sip I/O**. Keep in mind that **Sip I/O** will only secure the signaling and that the endpoints are ultimately responsible for securing the media.
+
+<img src="https://raw.githubusercontent.com/wiki/psanders/sipio/images/secure_signaling.png" width=600 vspace=30>
 
 ## Creating Self-signed Certificates (development and test)
 
-For development and test purposes a selfsigned certificate is enough. **Sip I/O** comes with a test certificate. If you need to regenerate the `keystore` file, use the following script:
+For development and test purposes a selfsigned certificate is enough. **Sip I/O** comes with a test certificate. If you need to regenerate the `keystore` file, go into `etc/certs` remove the file `keystore.jks` and use the following script:
 
 ```
 keytool -genkey -keyalg RSA \
@@ -37,7 +39,7 @@ spec:
 ...
 ```
 
-With the field `spec.securityContext.debugging` in the file `config/config.yml` set to `true` you can get some valuable information about the status of the configuration. You can also test your configuration using the following command:
+With the property `spec.securityContext.debugging` set to `true` you can get some valuable information about the status of the configuration. You can also test your configuration using the following command:
 
 ```
 openssl s_client -host 192.168.1.2 -port 5061    # Remember to use Sip I/O's IP
@@ -45,7 +47,7 @@ openssl s_client -host 192.168.1.2 -port 5061    # Remember to use Sip I/O's IP
 
 ## Setting up the Sip phones
 
-> For the purpose of this guide, we are using `Blink Pro`. Please verify the configuration of Sip-phone of choice.
+> For the purpose of this guide, we are using `Blink Pro`.
 
 Go to the account that you want to secure, select `Advanced -> Sip Signaling` and change the parameter `Primary Proxy` to `${proxyHost}:${proxyPort};transport=tls`. See the example in the following image:
 
@@ -57,4 +59,31 @@ If everything went well you should see a green padlock like the one in the image
 
 ## Dealing with CA Certificates (production)
 
-## Securing RTP
+The following summarizes the steps to generate and chain your certificate:
+
+1. Create a new Keystore
+
+```
+keytool -genkey -keyalg RSA \
+ -noprompt \
+ -alias ocean \
+ -keystore ocean.jks \
+ -storepass password \
+ -keypass password \
+ -validity 365 \
+ -keysize 2048 \
+ -dname "CN=sip.ocean.com, OU=OSS, O=Ocean Inc, L=Sanford, ST=NC, C=US"
+```
+
+2. Generate Your CSR with Your New Keystore 
+
+```
+keytool -certreq -alias ocean -keyalg RSA -file ocean.csr -keystore ocean.jks
+```
+> This is what you send to your CA
+
+3.  Import the CA certificate into the client Keystore.
+
+```
+keytool -import -keystore ocean.jks -file ca-certificate.pem.txt -alias theCARoot 
+```
