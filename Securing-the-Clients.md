@@ -11,8 +11,8 @@ keytool -genkey -keyalg RSA \
  -noprompt \
  -alias ocean \
  -keystore keystore.jks \
- -storepass pass \
- -keypass pass \
+ -storepass password \
+ -keypass password \
  -validity 365 \
  -keysize 2048 \
  -dname "CN=sip.ocean.com, OU=OSS, O=Ocean Inc, L=Sanford, ST=NC, C=US"
@@ -30,7 +30,7 @@ spec:
   securityContext:
     keyStore: etc/certs/keystore.jks
     trustStore: etc/certs/keystore.jks
-    keyStorePassword: 'pass'
+    keyStorePassword: 'password'
     keyStoreType: 'jks'
     debugging: true                  # Enabled debug only for testing
   transport:
@@ -77,8 +77,8 @@ keytool -genkey -keyalg RSA \
  -noprompt \
  -alias ocean \
  -keystore keystore.jks \
- -storepass pass \
- -keypass pass \
+ -storepass password \
+ -keypass password \
  -validity 365 \
  -keysize 2048 \
  -dname "CN=sip.ocean.com, OU=OSS, O=Ocean Inc, L=Sanford, ST=NC, C=US"
