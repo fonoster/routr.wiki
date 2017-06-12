@@ -61,7 +61,7 @@ If everything went well you should see a green padlock like the one in the image
 
 The following summarizes the steps to generate and chain your certificate:
 
-> The files rootCa.pem and rootCa.key are provided to simulate a trusted **Certificate Authority**
+> The files rootCA.pem and rootCA.key are provided to simulate a trusted **Certificate Authority**
 
 Create a new directory and download the following files:
 
