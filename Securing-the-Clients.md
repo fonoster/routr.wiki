@@ -65,8 +65,8 @@ The following summarizes the steps to generate and chain your certificate:
 
 Create a new directory and download the following files:
 
-- [rootCa.pem](https://raw.githubusercontent.com/wiki/psanders/sipio/certs/rootCa.pem)
-- [rootCa.key](https://raw.githubusercontent.com/wiki/psanders/sipio/certs/rootCa.key)
+- [rootCA.pem](https://raw.githubusercontent.com/wiki/psanders/sipio/certs/rootCA.pem)
+- [rootCA.key](https://raw.githubusercontent.com/wiki/psanders/sipio/certs/rootCA.key)
 
 Then...
 
