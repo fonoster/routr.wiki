@@ -16,8 +16,15 @@
 | spec.services.rest.credentials.username | Restful service secret | No |
 | spec.transport.bindAddr | Overwrites `spec.bindAddr` for transport entry | No |
 | spec.transport.port | Transport port | Yes |
-| spec.transport.protocol | Valid values are: tcp, udp, tls, sctp, ws, wss | Yes |
-| spec.logging.traceLevel | Verbosity of the sip-stack logging. Default is 0 | No |
+| spec.transport.protocol | Valid values are: `tcp`, `udp`, `tls`, `sctp`, `ws`, `wss` | Yes |
+| spec.logging.traceLevel | Verbosity of the sip-stack logging. Default is `0` | No |
+| spec.securityContext.keyStore | Path to keyStore  | Yes |
+| spec.securityContext.trustStore | Path to trueStore  | Yes |
+| spec.securityContext.keyStorePassword | Password for keyStore  | Yes |
+| spec.securityContext.keyStoreType | KeyStore type  | Yes |
+| spec.securityContext.client.authType | Type of client authentication. Default is `Disabled`. See https://goo.gl/1vKbXW for more options | No |
+| spec.securityContext.client.protocols.[*] | Accepted tls protocols. Default is [`TLSv1.2`, `TLSv1.1`, `TLSv1`] | No |
+| spec.securityContext.enabledDebug | Turns ON or OFF ssl debuging. Default is `false` | No |
 
 **Configuration Example**
 
