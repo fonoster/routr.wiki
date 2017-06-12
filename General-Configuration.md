@@ -24,7 +24,7 @@
 | spec.securityContext.keyStoreType | KeyStore type  | Yes |
 | spec.securityContext.client.authType | Type of client authentication. Default is `Disabled`. See https://goo.gl/1vKbXW for more options | No |
 | spec.securityContext.client.protocols.[*] | Accepted tls protocols. Default is [`TLSv1.2`, `TLSv1.1`, `TLSv1`] | No |
-| spec.securityContext.enabledDebug | Turns ON or OFF ssl debuging. Default is `false` | No |
+| spec.securityContext.debugging | Turns ON or OFF ssl debuging. Default is `false` | No |
 
 **Configuration Example**
 
