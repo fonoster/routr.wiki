@@ -90,7 +90,7 @@ keytool -genkey -keyalg RSA \
 keytool -certreq -alias ocean -keyalg RSA -file ocean.csr -keystore keystore.jks
 ```
 
-This is what you send to your CA. But for practice purpose we will simulate the process by running the following commands:
+The `.csr` (Certificate Signing Request) is what you would send to your CA(Certificate Authority. But for practice purpose we will simulate the process by running the following commands:
 
 ```
 openssl  x509  -req  -CA rootCA.pem -CAkey rootCA.key -in ocean.csr -out ocean-signed.cer  -days 365  -CAcreateserial
