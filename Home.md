@@ -20,8 +20,8 @@
 
 - TCP
 - UDP
-- Websocket
 - TLS
+- Websocket
 
 **Security**
 
