@@ -18,6 +18,8 @@ keytool -genkey -keyalg RSA \
  -dname "CN=sip.ocean.com, OU=OSS, O=Ocean Inc, L=Sanford, ST=NC, C=US"
 ```
 
+> :mag_right: `WSS` will not work with a self-signed certificate or without a proper CA. However, you can add a security exception by using `https` instead of `wss` in your browser's search bar, and then accepting the security certificate.
+
 ## Configuring Sip I/O
 
 To enable secure signaling in **Sip I/O**, backup `config/config.yml` and edit the file to look like this:
