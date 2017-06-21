@@ -1,6 +1,6 @@
 Follow this guide to secure the signaling between your Sip-phone and **Sip I/O**. Keep in mind that **Sip I/O** will only secure the signaling and that the endpoints are ultimately responsible for securing the media.
 
-<img src="https://raw.githubusercontent.com/wiki/psanders/sipio/images/secure_signaling.png" width=600 vspace=30>
+<img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/secure_signaling.png" width=600 vspace=30>
 
 ## Creating Self-signed Certificates (development and test)
 
@@ -53,11 +53,11 @@ openssl s_client -host 192.168.1.2 -port 5061    # Remember to use Sip I/O's IP
 
 Go to the account that you want to secure, select `Advanced -> Sip Signaling` and change the parameter `Primary Proxy` to `${proxyHost}:${proxyPort};transport=tls`. See the example in the following image:
 
-<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/blinkpro_tls_config.png" width=600>
+<img src="https://raw.githubusercontent.com/wiki/fonoster/sip.io/images/blinkpro_tls_config.png" width=600>
 
 If everything went well you should see a green padlock like the one in the image bellow:
 
-<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/blinkpro_tls_secured.png" width=400>
+<img src="https://raw.githubusercontent.com/wiki/fonoster/sip.io/images/blinkpro_tls_secured.png" width=400>
 
 ## Dealing with CA Certificates (production)
 
@@ -67,8 +67,8 @@ The following summarizes the steps to generate and chain your certificate:
 
 Create a new directory and download the following files:
 
-- [rootCA.pem](https://raw.githubusercontent.com/wiki/psanders/sipio/certs/rootCA.pem)
-- [rootCA.key](https://raw.githubusercontent.com/wiki/psanders/sipio/certs/rootCA.key)
+- [rootCA.pem](https://raw.githubusercontent.com/wiki/fonoster/sipio/certs/rootCA.pem)
+- [rootCA.key](https://raw.githubusercontent.com/wiki/fonoster/sipio/certs/rootCA.key)
 
 Then...
 
