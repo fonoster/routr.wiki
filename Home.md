@@ -10,8 +10,9 @@
 
 - Proxy
 - Registrar Service
-- Multi-Tenancy
+- Call Forking
 - Location Service (In-memory)
+- Multi-Tenancy
 - Access to the PSTN Using SIP Gateways
 
 **Transport**
