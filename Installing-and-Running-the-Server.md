@@ -2,16 +2,16 @@
 
 - Java 1.8 +
 
-> You will also need Gradle and Npm if you wish to build from source 
+> You will also need Gradle and NPM if you wish to build from source 
 
 ## Download Binaries
 
-Get the binaries as [zip](https://github.com/psanders/sipio/releases/download/1.0.0-M1/sipio.1.0.0-M1.zip) or [tar.gz](https://github.com/psanders/sipio/releases/download/1.0.0-M1/sipio.1.0.0-M1.tar.gz).
+Get the binaries as [zip](https://github.com/fonoster/sipio/releases/download/1.0.0-M1/sipio.1.0.0-M1.zip) or [tar.gz](https://github.com/fonoster/sipio/releases/download/1.0.0-M1/sipio.1.0.0-M1.tar.gz).
 
 or build from source
 
 ```bash
-git clone https://github.com/psanders/sipio
+git clone https://github.com/fonoster/sipio
 cd sipio
 npm i
 npm run pack # this will generate a sipio.$VERSION.tar.gz and sipio.$VERSION.zip uncompress 
