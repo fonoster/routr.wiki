@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/simple_call_setup_banner.png">
+<img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/simple_call_setup_banner.png">
 
 ***
 
@@ -47,12 +47,12 @@ The next file is `agents.yml`. The example file contains two sets of configurati
 
 The command `./sipioctl -- get agents` can be useful if you need to list the Agents you have in the system. Feel free to read the [[Control Tool Overview]] and [[Control Tool Cheatsheet]] for more useful commands.
 
-<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/get_agents_cmd_output.png" width=600>
+<img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/get_agents_cmd_output.png" width=600>
 
 The final piece of information that we need is the _**IP**_ of the interface that the server is listening on. 
 You may find this information on the server's initial output.
 
-<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/server_intial_output.png" width=600>
+<img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/server_intial_output.png" width=600>
 
 ## Configuring the Softphones
 
@@ -60,14 +60,14 @@ You may find this information on the server's initial output.
 
 Configure your softphone using the information you gather in the last step. Start by completing only the required information: _username_, _domain_, _password_. Also, In the advanced section use the server's IP as your _Registrar Server_ and _Proxy_. Here is how mine looks like:
 
-<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/telephone_config_general.png" width=500>
-<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/telephone_config_advanced.png" width=500>
+<img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/telephone_config_general.png" width=500>
+<img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/telephone_config_advanced.png" width=500>
 
 > Make sure to check the box "Use this account" to register your device
 
 If everything went well we just need to confirm that both softphones have registered correctly. Conveniently you can use the `.sipioctl -- locate` to obtain a list of "online" devices. This may seem like a lot of information. But what's relevant here is that both `john` and `janie` are present in the location service and therefore can reach each other.
 
-<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/location_service_output.png" width=600>
+<img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/location_service_output.png" width=600>
 
 ## Calling John!
 
@@ -75,7 +75,7 @@ This is a pretty easy step. Just type the device you want to call using the devi
 
 ## What’s Next?
 
-You can check out the [wiki](https://github.com/psanders/sip.io/wiki/Home) to see more examples. If you have any questions start an issue or contact me via:
+You can check out the [wiki](https://github.com/fonoster/sipio/wiki/Home) to see more examples. If you have any questions start an issue or contact me via:
 
-- Twitter: [@sandedro](https://twitter.com/sandedro)
-- Email: psanders@fonoster.com
+- Twitter: [@fonoster](https://twitter.com/fonoster)
+- Email: fonosterteam@fonoster.com
