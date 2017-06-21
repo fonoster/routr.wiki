@@ -6,7 +6,7 @@ A multinational company like _Walmart_ have thousands of stores that operate ind
 
 ## Double Agents
 
-<img src="https://raw.githubusercontent.com/wiki/psanders/sip.io/images/double_agent.png" width=400 style="margin-bottom: 50px">
+<img src="https://raw.githubusercontent.com/wiki/fonoster/sip.io/images/double_agent.png" width=400 style="margin-bottom: 50px">
 <br>
 
 Yes, you can have double Agents, or Agents that exist in a multi-domain setup. All you need to do is include the domain in the Agent's `spec.domain[*]` list. In the example before, john can send or receive calls from both domains, while the rest of the Agents are only allowed to call within the domain.
