@@ -53,7 +53,7 @@ Basic Commands:
     registry (reg)       shows providers registrations
     stop                 stops server
 
-Find more information at https://github.com/psanders/sipio/wiki
+Find more information at https://github.com/fonoster/sipio/wiki
 ```
 
 > **Important**: Some commands (ie.: create, delete) are not available in the default implementation of the `resources` modules. Only persistent implementations will allow such command.
