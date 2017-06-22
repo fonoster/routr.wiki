@@ -10,5 +10,4 @@
 * [[Control Tool Overview]]
 * [[Control Tool Cheatsheet]]
 * [[Tutorial: Simple Call Setup]]
-* [[Tutorial: Call Setup Using SIP.js]]
 * [[Tutorial: Peering with Asterisk]]
