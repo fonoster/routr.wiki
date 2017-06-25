@@ -36,14 +36,3 @@
 The following image depicts a typical SIP deployment with **Sip I/O**
 
 <img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/signal.png" hspace="10" vspace="5" style="margin-bottom: 50px">
-
-## Some Key Concepts
-
-| Concept | Description |
-| -- | -- |
-| Agents  | Agents represent SIP endpoints such as softphones and IP phones |
-| Domains | Use Domains to place Agents withing the same context |
-| Peers   | Peers are similar than Agents, but they are not bound to a Domain (ie.: a media server) |
-| Gateway | A Gateway is a SIP entity that allows Sip I/O to connect to the PSTN |
-| DID     | Routes and translate calls between the PSTN and Sip I/O. |
-
