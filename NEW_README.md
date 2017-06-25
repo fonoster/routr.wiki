@@ -1,7 +1,7 @@
 <a href="https://github.com/fonoster/sipio"><img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/logo3.png"  width="200"></a>
 
 * [Description](#description)
-* [Key Concepts](#key_concepts)
+* [Key Concepts](#key-concepts)
 * [Running the Server](#running-the-server)
 * [Support](#support)
 * [Contributing](#contribuiting)
