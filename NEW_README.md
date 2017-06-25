@@ -38,10 +38,10 @@ This table includes some important concepts, including the different routing typ
 | Peer    | Similar to Agents but without Domain boundaries                 |
 | Gateway | SIP entity that allows call termination                         |
 | DID     | Routes and translate calls between the PSTN and Sip I/O         |
-| Intra-Domain Routing (IDR)   | Routing type for calling within the same Domain  |
-| Domain Ingress Routing (DIR) | Calling from the PSTN to an Agent or Peer |
-| Domain Egress Routing (DER)  | Calling from an Agent to the PSTN thru a Gateway |
-| Peer Egress Routing (PER)    | Similar to *DER* but applies only to Peers |
+| Intra-Domain Routing  | Routing type for calling within the same Domain  |
+| Domain Ingress Routing | Calling from the PSTN to an Agent or Peer |
+| Domain Egress Routing  | Calling from an Agent to the PSTN thru a Gateway |
+| Peer Egress Routing | Similar to *DER* but applies only to Peers |
 
 ## Running the Server :arrow_down:
 
