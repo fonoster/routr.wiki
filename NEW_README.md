@@ -1,16 +1,12 @@
 <a href="https://github.com/fonoster/sipio"><img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/logo3.png"  width="200"></a>
 
 * [Description](Description)
-* [Sample setups]()
-    * [VOIP Setup at Home]()
-    * [Peering with Asterisk]()
-    * [Video-chat (Coming-soon)]()
 * [Key Concepts]()
 * [Running the Server]()
 * [Support]()
 * [Contributing]()
 * [Authors]()
-* [License]()
+* [Copyright]()
 
 ## Description
 
@@ -38,14 +34,14 @@ This table includes some important concepts, including the different routing typ
 | Peer    | Similar to Agents but without Domain boundaries                 |
 | Gateway | SIP entity that allows call termination                         |
 | DID     | Routes and translate calls between the PSTN and Sip I/O         |
-| Intra-Domain Routing  | Routing type for calling within the same Domain  |
-| Domain Ingress Routing | Calling from the PSTN to an Agent or Peer |
+| Intra-Domain Routing   | Routing type for calling within the same Domain  |
+| Domain Ingress Routing | Calling from the PSTN to an Agent or Peer        |
 | Domain Egress Routing  | Calling from an Agent to the PSTN thru a Gateway |
-| Peer Egress Routing | Similar to *DER* but applies only to Peers |
+| Peer Egress Routing    | Similar to *DER* but applies only to Peers       |
 
-## Running the Server :arrow_down:
+## Running the Server 🆙 
 
-Install `Java 1.8 +`, get the binary as [tar.gz](https://github.com/fonoster/sipio/releases/download/1.0.0-M2/sipio.1.0.0-M2.tar.gz) or [zip](https://github.com/fonoster/sipio/releases/download/1.0.0-M2/sipio.1.0.0-M2.zip), and then from within the server's folder simply run:
+Install `Java 1.8 +`, get the binaries as [tar.gz](https://github.com/fonoster/sipio/releases/download/1.0.0-M2/sipio.1.0.0-M2.tar.gz) or [zip](https://github.com/fonoster/sipio/releases/download/1.0.0-M2/sipio.1.0.0-M2.zip), and then from within the server's folder simply run:
 
 ```bash
 ./sipio
