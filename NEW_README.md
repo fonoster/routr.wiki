@@ -29,7 +29,7 @@ It also provides with capabilities that are suitable for the enterprise and pers
 
 ## Key Concepts :books:
 
-Here are some important **Sip I/O** concepts including the different routing types implemented by the server.
+This table includes some important concepts, including the different routing types implemented by the server.
 
 | Concept | Description |
 | -- | -- |
