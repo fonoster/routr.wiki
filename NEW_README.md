@@ -3,10 +3,10 @@
 * [Description](#description)
 * [Key Concepts](#key-concepts)
 * [Running the Server](#running-the-server)
-* [Support]()
-* [Contributing]()
-* [Authors]()
-* [Copyright]()
+* [Support](#support)
+* [Contributing](#contribuiting)
+* [Authors](#authors)
+* [Copyright](#copyright)
 
 ## Description
 
