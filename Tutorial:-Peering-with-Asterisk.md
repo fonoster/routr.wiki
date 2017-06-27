@@ -75,7 +75,7 @@ exten => 1001,n,Playback(tt-monkeys)
 exten => 1001,n,Hangupgup
 ```
 
-Reload your Asterisk and check the location service. A new device will appear.
+Restart your Asterisk and check the location service. A new device will appear.
 
 <img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/locate_john_and_ast.png" width=600 >
 
