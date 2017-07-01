@@ -2,7 +2,7 @@
 
 ***
 
-This tutorial explores the use case of using Asterisk merely as a Media Server and a more specialized software, like **Sip I/O**, to take care of the signaling and resource management. In other words, Asterisk will be in charge of the IVRs, Voice Mail, Call Recording, etc. While **Sip I/O** deals with connecting Agents, Peers, and Gateways. The following illustration depicts our scenario:
+This tutorial explores the use case of using Asterisk merely as a Media Server and a more specialized software, like **Sip I/O**, to take care of the signaling and resource management. In other words, Asterisk will be in charge of the ivrs, voice mail, call recording, and **Sip I/O** will deal with connecting Agents, Peers, and Gateways. The following illustration depicts our scenario:
 
 <img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/peering_ilustration.png" width=600 vspace=50>
 
