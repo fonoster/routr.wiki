@@ -2,11 +2,21 @@
 
 ***
 
+**Table of content**
+1. [Description](#description)
+1. [Requirements](#requirements)
+2. [Configuration Overview](#configuration-overview)
+3. [Configuring Asterisk](#configuring-asterisk)
+4. [Calling Asterisk from John’s device](#calling-asterisk-from-johns-device)
+5. [What’s Next?](#whats-next)
+
+## Description
+
 This tutorial explores the use case of using Asterisk merely as a Media Server and a more specialized software, like **Sip I/O**, to take care of the signaling and resource management. In other words, Asterisk will be in charge of the ivrs, voice mail, call recording, and **Sip I/O** will deal with connecting Agents, Peers, and Gateways. The following illustration depicts our scenario:
 
 <img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/peering_ilustration.png" width=600 vspace=50>
 
-**Requirements**
+## Requirements
 
 This tutorial assumes the following:
 
