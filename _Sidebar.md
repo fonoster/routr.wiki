@@ -10,4 +10,4 @@
 * [[Control Tool Overview]]
 * [[Control Tool Cheatsheet]]
 * [[Tutorial: Simple Call Setup]]
-* [[Tutorial: Peering with Asterisk]]
+* [[Tutorial: Sip I/O as Asterisk frontend]]
