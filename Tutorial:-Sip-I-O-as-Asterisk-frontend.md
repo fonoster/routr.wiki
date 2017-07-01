@@ -4,11 +4,11 @@
 
 **Table of content**
 1. [Description](#description)
-1. [Requirements](#requirements)
-2. [Configuration Overview](#configuration-overview)
-3. [Configuring Asterisk](#configuring-asterisk)
-4. [Calling Asterisk from John’s device](#calling-asterisk-from-johns-device)
-5. [What’s Next?](#whats-next)
+2. [Requirements](#requirements)
+3. [Configuration Overview](#configuration-overview)
+4. [Configuring Asterisk](#configuring-asterisk)
+5. [Calling Asterisk from John’s device](#calling-asterisk-from-johns-device)
+6. [What’s Next?](#whats-next)
 
 ## Description
 
