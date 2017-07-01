@@ -53,11 +53,11 @@ openssl s_client -host 192.168.1.2 -port 5061    # Remember to use Sip I/O's IP
 
 Go to the account that you want to secure, select `Advanced -> Sip Signaling` and change the parameter `Primary Proxy` to `${proxyHost}:${proxyPort};transport=tls`. See the example in the following image:
 
-<img src="https://raw.githubusercontent.com/wiki/fonoster/sip.io/images/blinkpro_tls_config.png" width=600>
+<img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/blinkpro_tls_config.png" width=600>
 
 If everything went well you should see a green padlock like the one in the image bellow:
 
-<img src="https://raw.githubusercontent.com/wiki/fonoster/sip.io/images/blinkpro_tls_secured.png" width=400>
+<img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/blinkpro_tls_secured.png" width=400>
 
 ## Dealing with CA Certificates (production)
 
