@@ -150,7 +150,7 @@ If everything went well we just need to confirm that both softphones have regist
 
 ## Making calls
 
-This is a pretty easy step. If everything went well you will be able to call devices inside and outside your domain. Simply use the destination URI (eg.: 100@sip.local or 7853178060@sip.local). 
+This is a pretty easy step. If everything went well you will be able to call devices inside and outside your domain. Simply use the destination URI (eg.: 1001@sip.local or 7853178060@sip.local). 
 
 ## What’s Next?
 
