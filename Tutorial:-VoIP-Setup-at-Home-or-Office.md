@@ -37,7 +37,7 @@ A set of sample configuration conveting this scenario, can be found at [basic sa
 
 To configure the Gateway you must consult your sip provider and obtain the credentials and `registration host`. The key fields for the configuration are `metadata.ref`, `spec.regService.host` and `spec.regService.credentials`. Here is an example:
 
-```
+```yml
 - API version: v1draft1
   kind: Gateway
   metadata:
@@ -56,7 +56,7 @@ To configure the Gateway you must consult your sip provider and obtain the crede
 
 To configure your DID or virtual number, you must open and edit the file `config/dids.yml`. Notice in the example below, how your reference the Gateway by using the field `metadata.geRef`. The key field while configuring DIDs are `spec.location.telUrl` and `spec.location.aorLink`. Keep in mind that the number in `spec.location.telUrl` must be formated exactly as sent by the provider. 
 
-```
+```yml
 - apiVersion: v1draft1
   kind: DID
   metadata:
@@ -76,7 +76,7 @@ To configure your DID or virtual number, you must open and edit the file `config
 
 **Sip I/O** is a Domain centric Sip Server. A Domain is use to group several Agents in the same context. The Domain URI can be an arbitrary name but we recommend using a fully qualified domain name (FQDN). You will also need to setup and *EgressPolicy* to allow calls outside the Domain. Here is how the `config/domains.yml` file needs to look like:
 
-```
+```yml
 - apiVersion: v1draft1
   kind: Domain
   metadata:
@@ -95,7 +95,7 @@ We will now create the Agents `1001` and `1002`. Keep in mind that field `spec.c
 
 Pay close attention to the credentials block since it contains the username and secret for both Agents.
 
-```
+```yml
 - apiVersion: v1draft1
   kind: Agent
   metadata:
@@ -135,9 +135,9 @@ Your output should be as follows:
 
 ## Configuring the Sip devices
 
-> I'm using "Telephone" for this example. You might use any softphone you wish, but keep in mind that the configuration will look slightly different.
+> We are using "Telephone" for this example. You might use any softphone you wish, just keep in mind that the configuration will look slightly different.
 
-Configure your softphone using the information you gather in the last step. Start by completing only the required information: _username_, _domain_, _password_. Also, In the advanced section use the server's IP as your _Registrar Server_ and _Proxy_. Here is how mine looks like:
+Configure your softphone using the information you gather in the last step. Start by completing only the required information: _username_, _domain_, _password_. Also, In the advanced section use the server's **IP** as your _Registry Server_ and _Proxy_. Here is how mine looks like:
 
 <img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/telephone_config_general.png" width=500>
 <img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/telephone_config_advanced.png" width=500>
