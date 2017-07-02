@@ -96,7 +96,7 @@ We can now call `ast@sip.ocean.com` and if everything went well listen to a grou
 
 ## What’s Next?
 
-You can check out the [wiki](https://github.com/fonoster/sipio/wiki/Home) to see more examples. If you have any questions start an issue or contact me via:
+You can check out the [wiki](https://github.com/fonoster/sipio/wiki/Home) to see more examples. If you have any questions start an issue or contact us via:
 
 - Twitter: [@fonoster](https://twitter.com/fonoster)
 - Email: fonosterteam@fonoster.com
