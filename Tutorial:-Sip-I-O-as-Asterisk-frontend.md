@@ -4,12 +4,12 @@
 
 **Content**
 
-1. [Description](#description)
-2. [Requirements](#requirements)
-3. [Configuration Overview](#configuration-overview)
-4. [Configuring Asterisk](#configuring-asterisk)
-5. [Calling Asterisk from John’s device](#calling-asterisk-from-johns-device)
-6. [What’s Next?](#whats-next)
+- [Description](#description)
+- [Requirements](#requirements)
+- [Configuration Overview](#configuration-overview)
+- [Configuring Asterisk](#configuring-asterisk)
+- [Calling Asterisk from John’s device](#calling-asterisk-from-johns-device)
+- [What’s Next?](#whats-next)
 
 ## Description
 
@@ -35,7 +35,7 @@ The first file we will examine and change is `config/peers.yml`. Make note of th
 
 `config/peers.yml`
 
-```
+```yml
 - apiVersion: v1draft1
   kind: Peer
   metadata:
