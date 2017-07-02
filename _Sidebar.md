@@ -9,5 +9,5 @@
 * [[NAT Issues]]
 * [[Control Tool Overview]]
 * [[Control Tool Cheatsheet]]
-* [[Tutorial: Simple Call Setup]]
+* [[Tutorial: VoIP Setup at Home or Office]]
 * [[Tutorial: Sip I/O as Asterisk frontend]]
