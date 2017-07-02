@@ -24,7 +24,7 @@ keytool -genkey -keyalg RSA \
 
 To enable secure signaling in **Sip I/O**, backup `config/config.yml` and edit the file to look like this:
 
-```
+```yml
 apiVersion: v1draft1
 metadata:
   userAgent: Sip I/O v1.0
