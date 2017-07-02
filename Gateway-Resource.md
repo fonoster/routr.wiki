@@ -12,7 +12,7 @@
 | spec.regService.credentials.secret |  Gateway secret  | Yes |
 | spec.regService.host | Gateway host | Yes |
 | spec.regService.transport | Protocol for signaling | No |
-| spec.regService.registries[*] | Additional registries for ingress calls | No |
+| spec.regService.registries.[*] | Additional registries for ingress calls | No |
 
 **Configuration Example**
 
