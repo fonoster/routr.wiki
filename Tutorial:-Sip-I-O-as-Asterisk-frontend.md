@@ -4,12 +4,12 @@
 
 **Content**
 
-1. [Description](#description)
-2. [Requirements](#requirements)
-3. [Configuration Overview](#configuration-overview)
-4. [Configuring Asterisk](#configuring-asterisk)
-5. [Calling Asterisk from John’s device](#calling-asterisk-from-johns-device)
-6. [What’s Next?](#whats-next)
+- [Description](#description)
+- [Requirements](#requirements)
+- [Configuration Overview](#configuration-overview)
+- [Configuring Asterisk](#configuring-asterisk)
+- [Calling Asterisk from John’s device](#calling-asterisk-from-johns-device)
+- [What’s Next?](#whats-next)
 
 ## Description
 
@@ -35,7 +35,7 @@ The first file we will examine and change is `config/peers.yml`. Make note of th
 
 `config/peers.yml`
 
-```
+```yml
 - apiVersion: v1draft1
   kind: Peer
   metadata:
@@ -96,7 +96,7 @@ We can now call `ast@sip.ocean.com` and if everything went well listen to a grou
 
 ## What’s Next?
 
-You can check out the [wiki](https://github.com/fonoster/sipio/wiki/Home) to see more examples. If you have any questions start an issue or contact me via:
+You can check out the [wiki](https://github.com/fonoster/sipio/wiki/Home) to see more examples. If you have any questions start an issue or contact us via:
 
 - Twitter: [@fonoster](https://twitter.com/fonoster)
 - Email: fonosterteam@fonoster.com
