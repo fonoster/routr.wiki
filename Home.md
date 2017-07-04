@@ -1,5 +1,3 @@
-[![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/fonoster/sipio/issues) [![Join the chat at https://gitter.im/sip-io/Lobby](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/sip-io/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-
 <a href="https://github.com/fonoster/sipio"><img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/logo.png" align="left" hspace="10" vspace="5" width="80" style="margin-right: 20px;"></a>
 
 **Sip I/O** is a lightweight sip proxy, location server, and registrar that provides a reliable and scalable SIP infrastructure for telephony carriers, communication service providers, and integrators. It also provides with capabilities that are suitable for the enterprise and personal needs. To get involved in the development of this project please contact us at [@fonoster](https://twitter.com/fonoster).
@@ -31,6 +29,22 @@
 
 - Rest Service
 - Command Line Tool for Admin Operations
+
+## Key Concepts
+
+This following table features some important concepts, including the different routing types implemented by the server.
+
+| Concept | Description |
+| -- | -- |
+| Agent   | Agents represent SIP endpoints such as softphones and IP phones |
+| Domain  | Enables the creation of isolated groups of Agents               |
+| Peer    | Similar to Agents but without Domain boundaries                 |
+| Gateway | SIP entity that allows call termination                         |
+| DID     | Routes and translate calls between the PSTN and Sip I/O         |
+| Intra-Domain Routing  | Routing type for calling within the same Domain   |
+| Domain Ingress Routing | Calling from the PSTN to an Agent or Peer        |
+| Domain Egress Routing | Calling from an Agent to the PSTN thru a Gateway  |
+| Peer Egress Routing | Similar to *DER* but applies only to Peers          |
 
 ## Typical Deployment
 The following image depicts a typical SIP deployment with **Sip I/O**
