@@ -6,13 +6,13 @@
 * [Support](#support)
 * [Contributing](#contribuiting)
 * [Authors](#authors)
-* [Copyright](#copyright)
+* [License](#license)
+
+***
 
 ## Description
 
-Sip I/O is a lightweight sip proxy, location server, and registrar that provides a reliable and scalable SIP infrastructure for telephony carriers, communication service providers, and integrators. 
-
-It also provides with capabilities that are suitable for the enterprise and personal needs. For a list of features and documentation about the project please visit the wiki. To get involved in the development of this project, please contact us at @fonoster.
+**Sip I/O** is a lightweight sip proxy, location server, and registrar that provides a reliable and scalable SIP infrastructure for telephony carriers, communication service providers, and integrators. For a list of features and documentation please visit the [wiki](https://github.com/fonoster/sipio/wiki). To get involved in the development of this project, please contact us at [@fonoster](https://twitter.com/fonoster).
 
 **You can use it for:**
 
@@ -29,7 +29,7 @@ This table includes some important concepts, including the different routing typ
 
 | Concept | Description |
 | -- | -- |
-| Agent   | Agents represent SIP endpoints such as softphones and IP phones |
+| Agent   | Agents represent SIP endpoints (e.g. softphones and ip-phones) |
 | Domain  | Enables the creation of isolated groups of Agents               |
 | Peer    | Similar to Agents but without Domain boundaries                 |
 | Gateway | SIP entity that allows call termination                         |
@@ -61,5 +61,5 @@ For contributing, please see the following links:
 ## Authors
  - [Pedro Sanders](https://github.com/psanders)
 
-## Copyright
+## License
 Copyright (C) 2017 by [Fonoster Inc](https://github.com/fonoster). MIT License (see [LICENSE](https://github.com/fonoster/sipio/blob/master/LICENSE) for details).
