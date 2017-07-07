@@ -6,7 +6,7 @@
 
 ## Download Binaries
 
-Get the binaries as [zip](https://github.com/fonoster/sipio/releases/download/1.0.0-M2/sipio.1.0.0-M2.zip) or [tar.gz](https://github.com/fonoster/sipio/releases/download/1.0.0-M2/sipio.1.0.0-M2.tar.gz).
+Get the binaries as [tar.gz](https://github.com/fonoster/sipio/releases/download/1.0.0-M2/sipio.1.0.0-M2.tar.gz) or [zip](https://github.com/fonoster/sipio/releases/download/1.0.0-M2/sipio.1.0.0-M2.zip).
 
 ## Build from Source
 
@@ -25,7 +25,11 @@ project. Your output will look similar to this:
 ```bash
 $ ./sipio
 [INFO ] Starting Sip I/O
-[INFO ] Listening on IP **192.168.1.2**        # Take note of this IP since you will need as our OUTBOUND_PROXY
+[INFO ] Listening @ 172.18.0.4:5060 [udp]
+[INFO ] Listening @ 172.18.0.4:5060 [tcp]
+[INFO ] Listening @ 172.18.0.4:5061 [tls]
+[INFO ] Starting Location service
+[INFO ] Starting Registry service
 [INFO ] Starting Restful service on port 4567
 ```
 
