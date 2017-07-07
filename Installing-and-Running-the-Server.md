@@ -6,7 +6,7 @@
 
 ## Download Binaries
 
-Get the binaries as [zip](https://github.com/fonoster/sipio/releases/download/1.0.0-M1/sipio.1.0.0-M1.zip) or [tar.gz](https://github.com/fonoster/sipio/releases/download/1.0.0-M1/sipio.1.0.0-M1.tar.gz).
+Get the binaries as [zip](https://github.com/fonoster/sipio/releases/download/1.0.0-M2/sipio.1.0.0-M2.zip) or [tar.gz](https://github.com/fonoster/sipio/releases/download/1.0.0-M2/sipio.1.0.0-M2.tar.gz).
 
 ## Build from Source
 
