@@ -5,6 +5,7 @@
 | Property | Description | Required |
 | --- | --- | --- |
 | apiVersion | Indicates the version of the resource (Not yet implemented) | yes |
+| metadata.userAgent| Sets sip header `User-Agent` to the desired value | No |
 | spec.bindAddr | Default stack IP address  | No | 
 | spec.externAddr | IP address to advertise | No | 
 | spec.recordRoute | Stay within the signaling path | No |
