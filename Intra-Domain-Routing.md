@@ -61,6 +61,6 @@ And voila! That's all the configuration you need for intra-domain communication.
 
 The following rules apply to Intra-Domain Routing:
 
-- Can only call other Agents in the same domain
-- Can only register with an existing Domain
-- Are not allowed to send a Digest username different the username in the `From-Header`
+- Agents can only call other Agents in the same Domain
+- Agents must belong to a Domain
+- Agents Are not allowed to send a Digest username different than the username in the `From-Header`
