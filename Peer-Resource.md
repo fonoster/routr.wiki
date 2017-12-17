@@ -25,6 +25,7 @@
       username: ast
       secret: 'astsecret'
     device: astserver      # If is not define the IP address will be use
+    contactAddr: '192.168.1.2:6060' 
 ```
 
 This peer can be reached by using `ast@astserver`.
