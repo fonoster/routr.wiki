@@ -10,6 +10,7 @@
 | spec.credentials.username | Peer's credential username | Yes |
 | spec.credentials.secret | Peer's credential secret | Yes |
 | spec.device | When set it will be used by the location service  | No |
+| spec.contactAddr | When set will advertise this as the contactURI | No |
 
 **Configuration Example**
 
