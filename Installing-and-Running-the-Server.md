@@ -8,7 +8,7 @@
 
 Get the binaries as [tar.gz](https://github.com/fonoster/sipio/releases/download/1.0.0-M2/sipio.1.0.0-M2.tar.gz) or [zip](https://github.com/fonoster/sipio/releases/download/1.0.0-M2/sipio.1.0.0-M2.zip).
 
-## Build from Source
+## Or Build from Source
 
 ```bash
 git clone https://github.com/fonoster/sipio
