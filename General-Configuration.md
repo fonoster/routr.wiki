@@ -8,6 +8,7 @@
 | metadata.userAgent| Sets sip header `User-Agent` to the desired value | No |
 | spec.bindAddr | Default stack IP address  | No | 
 | spec.externAddr | IP address to advertise | No | 
+| spec.localnets | Local networks. Use in combination with spec.externAddr | No |
 | spec.recordRoute | Stay within the signaling path | No |
 | spec.addressInfo.[*] | Custom tag with the did information | No | 
 | spec.accessControlList.deny.[*] | Deny incoming traffic from network list | No | 
