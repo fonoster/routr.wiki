@@ -1,12 +1,16 @@
-Follow this guide to secure the signaling between your Sip-phone and **Sip I/O**. Keep in mind that **Sip I/O** will only secure the signaling and that the endpoints are ultimately responsible for securing the media.
+Follow this guide to secure the signaling between your endpoints and **Sip I/O**. Keep in mind that **Sip I/O** will only secure the signaling and that the endpoints are ultimately responsible for securing the media.
 
 <img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/secure_signaling.png" width=600 vspace=30>
 
-## Creating Self-signed Certificates (development and test)
+## Creating a Java Keystore(.JKS) Certificate
 
-For development and test purposes a selfsigned certificate is enough. **Sip I/O** comes with a test certificate. If you need to regenerate the `keystore` file, go into `etc/certs` remove the file `keystore.jks` and use the following script:
+**Sip I/O** needs a keystore (.jks) in order to properly handling the certificates. The following steps will create a valid keystore file using a self-signed method or using the free [Let's Encrypt service](https://letsencrypt.org/).
 
-```
+### Creating a self-signed Certificate
+
+Perhaps the easiest way to create a valid certificate for **Sip I/O** is using a self-signed certificate. To generate the certificate change into `etc/certs` in your **Sip I/O** installation and run the following script:
+
+```bash
 keytool -genkey -keyalg RSA \
  -noprompt \
  -alias ocean \
@@ -18,9 +22,37 @@ keytool -genkey -keyalg RSA \
  -dname "CN=sip.ocean.com, OU=OSS, O=Ocean Inc, L=Sanford, ST=NC, C=US"
 ```
 
-> :mag_right: `WSS` will not work with a self-signed certificate or without a proper CA. However, you can add a security exception by using `https` instead of `wss` in your browser's search bar, and then accepting the security certificate.
+Remember to adjust the values to match your project's information.
 
-## Configuring Sip I/O
+> :mag_right: `WSS` will not work with a self-signed certificate. However, you can add a security exception by using `https` instead of `wss` in your browser's search bar and then accepting the security certificate.
+
+### Creating a Certificate using Let’s Encrypt
+
+The recommended way to create a valid certificate for **Sip I/O** is using the free service [Let's Encrypt](https://letsencrypt.org). Please go to https://letsencrypt.org/ for details on how to install the required tooling. To generate the certificate, use the following steps:
+
+**1. Create keys**
+
+```bash
+certbot certonly --standalone -d ocean.com --email admin@ocean.com
+```
+
+Change to the directory where the certificates were created(probably /etc/letsencrypt/live/ocean.com).
+
+**2. Create a PKCS12 file containing full chain and private key**
+
+```bash
+openssl pkcs12 -export -in fullchain.pem -inkey privkey.pem -out pkcs.p12 -name keystore.jks
+```
+
+Please make note of the password since you will need it next step and also for your settings in **Sip I/O**.
+
+**3. Convert PKCS12 to Keystore**
+
+```bash
+keytool -importkeystore -srckeystore keystore.pkcs12 -srcstoretype PKCS12 -destkeystore keystore.jks
+```
+
+## Installing the Certificate in Sip I/O
 
 To enable secure signaling in **Sip I/O**, backup `config/config.yml` and edit the file to look like this:
 
@@ -47,7 +79,7 @@ With the property `spec.securityContext.debugging` set to `true` you can get som
 openssl s_client -host 192.168.1.2 -port 5061    # Remember to use Sip I/O's IP
 ```
 
-## Setting up the Sip phones
+## Setting up the Sip Phones
 
 > For the purpose of this guide, we are using `Blink Pro`.
 
@@ -58,59 +90,3 @@ Go to the account that you want to secure, select `Advanced -> Sip Signaling` an
 If everything went well you should see a green padlock like the one in the image bellow:
 
 <img src="https://raw.githubusercontent.com/wiki/fonoster/sipio/images/blinkpro_tls_secured.png" width=400>
-
-## Dealing with CA Certificates (production)
-
-The following summarizes the steps to generate and chain your certificate:
-
-> The files rootCA.pem and rootCA.key are provided to simulate a trusted **Certificate Authority**
-
-Create a new directory and download the following files:
-
-- [rootCA.pem](https://raw.githubusercontent.com/wiki/fonoster/sipio/certs/rootCA.pem)
-- [rootCA.key](https://raw.githubusercontent.com/wiki/fonoster/sipio/certs/rootCA.key)
-
-Then...
-
-1. Create a new Keystore
-
-```
-keytool -genkey -keyalg RSA \
- -noprompt \
- -alias ocean \
- -keystore keystore.jks \
- -storepass password \
- -keypass password \
- -validity 365 \
- -keysize 2048 \
- -dname "CN=sip.ocean.com, OU=OSS, O=Ocean Inc, L=Sanford, ST=NC, C=US"
-```
-
-2. Generate Your CSR with Your New Keystore 
-
-```
-keytool -certreq -alias ocean -keyalg RSA -file ocean.csr -keystore keystore.jks
-```
-
-The `.csr` (Certificate Signing Request) is what you would send to your CA(Certificate Authority. But for practice purpose we will simulate the process by running the following commands:
-
-```
-openssl  x509  -req  -CA rootCA.pem -CAkey rootCA.key -in ocean.csr -out ocean-signed.cer  -days 365  -CAcreateserial
-```
-
-3.  Import the signed certificate into the Keystore.
-
-The Certificate Authority (i.e: Verisign) will send you a signed certificate. To finish the process we just need to add this to our chain:
-
-```
-keytool -import -keystore keystore.jks -file ocean-signed.cer -alias theCARoot 
-```
-
-4. Verify the Chain
-
-```
-keytool -list -v -keystore keystore.jks
-```
-
-> You might want to remove all the files except for `keystore.jks` and re-test the secured communication with
-> your Sip-phone.
