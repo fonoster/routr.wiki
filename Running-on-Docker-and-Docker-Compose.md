@@ -14,7 +14,7 @@ docker pull fonoster/sipio
 docker run -it \
     -p 5060:5060 \
     -p 5060:5060/udp \
-    -p 5061-5064:5061-5064 \
+    -p 5061-5063:5061-5063 \
     -e EXTERN_ADDR=${your host address} \
     fonoster/sipio
 ```
