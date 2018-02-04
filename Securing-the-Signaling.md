@@ -54,7 +54,7 @@ keytool -importkeystore -srckeystore keystore.pkcs12 -srcstoretype PKCS12 -destk
 
 ## Installing the Certificate in Sip I/O
 
-To enable secure signaling in **Sip I/O**, backup `config/config.yml` and edit the file to look like this:
+To enable secure signaling in **Sip I/O**, copy your certificate in `etc/certs` and edit the file `config/config.yml` to look like this:
 
 ```yml
 apiVersion: v1draft1
