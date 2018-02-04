@@ -23,7 +23,7 @@ If you have docker-compose installed, just run
 git clone https://github.com/fonoster/sipio.git
 cd sipio
 docker-compose build
-docker-compose run -e EXTERN_ADDR=192.168.1.2 sipio
+export EXTERN_ADDR=192.168.1.2 && docker-compose run sipio
 ```
 
 > Make sure you use your host address
