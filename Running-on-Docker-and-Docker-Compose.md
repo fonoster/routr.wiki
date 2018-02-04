@@ -1,4 +1,4 @@
-> This is still a working in progress. We are currently having some NAT issues while running **Sip I/O** in Docker. Please come back soon for updates.
+This is still a working in progress. We are currently having some NAT issues while running **Sip I/O** in container environments. Please come back soon for updates.
 
 ## Running with Docker
 
