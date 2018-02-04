@@ -2,33 +2,38 @@
 
 ## Running with Docker
 
-### Pull lastest
+**Pull the image**
 
 ```bash
 docker pull fonoster/sipio
 ```
 
-### Run lastest
-```bash
-docker run -it -p 5060:5060 -p 5060:5060/udp -e EXTERN_ADDR=192.168.1.2 fonoster/sipio
-```
+**To run:**
 
-> Make sure you use your host address.
+```bash
+docker run -it \
+    -p 5060:5060 \
+    -p 5060:5060/udp \
+    -p 5061-5064:5061-5064 \
+    -e EXTERN_ADDR=${your host address} \
+    fonoster/sipio
+```
 
 ## Running with docker-compose
 
-If you have docker-compose installed, just run
+**Pull the image**
 
 ```bash
-git clone https://github.com/fonoster/sipio.git
-cd sipio
-docker-compose build
-export EXTERN_ADDR=192.168.1.2 && docker-compose up
+docker-compose pull
 ```
 
-> Make sure you use your host address
+**To run:**
 
-### Destroying the container
+```bash
+export EXTERN_ADDR=${your host address} && docker-compose up
+```
+
+**Destroying the container**
 
 ```bash
 docker-compose down
