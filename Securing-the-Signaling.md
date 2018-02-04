@@ -44,7 +44,7 @@ Change to the directory where the certificates were created(probably /etc/letsen
 openssl pkcs12 -export -in fullchain.pem -inkey privkey.pem -out pkcs.p12 -name keystore.jks
 ```
 
-Please make note of the password since you will need it next step and also for your settings in **Sip I/O**.
+Please make note of the password since you will need it in the following step and also for your settings in **Sip I/O**.
 
 **3. Convert PKCS12 to Keystore**
 
