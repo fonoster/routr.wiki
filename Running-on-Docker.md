@@ -12,6 +12,7 @@ docker pull fonoster/sipio
 
 ```bash
 docker run -it \
+    -p 4567:4567 \
     -p 5060:5060 \
     -p 5060:5060/udp \
     -p 5061-5063:5061-5063 \
