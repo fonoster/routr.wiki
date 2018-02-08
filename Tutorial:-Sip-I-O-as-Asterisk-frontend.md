@@ -83,7 +83,7 @@ We are going to use a very simple dialplan to play a sound file. Again, make a b
 [default]
 exten => 1001,1,Answer
 exten => 1001,n,Playback(tt-monkeys)
-exten => 1001,n,Hangupgup
+exten => 1001,n,Hangup
 ```
 
 Restart your Asterisk and check the location service. A new device will appear.
