@@ -65,6 +65,7 @@ spec:
     keyStore: etc/certs/keystore.jks
     trustStore: etc/certs/keystore.jks
     keyStorePassword: 'password'
+    trustStorePassword: 'password'
     keyStoreType: 'jks'
     debugging: true                  # Enabled debug only for testing
   transport:
