@@ -16,7 +16,7 @@ docker run -it \
     -p 5060:5060 \
     -p 5060:5060/udp \
     -p 5061-5063:5061-5063 \
-    -e EXTERN_ADDR=${your host address} \
+    -e SIPIO_EXTERN_ADDR=${your host address} \
     fonoster/sipio
 ```
 
@@ -31,7 +31,7 @@ docker-compose pull
 **To run:**
 
 ```bash
-export EXTERN_ADDR=${your host address} && docker-compose up
+export SIPIO_EXTERN_ADDR=${your host address} && docker-compose up
 ```
 
 **Destroying the container**
