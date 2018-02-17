@@ -37,6 +37,7 @@ This following table features some important concepts, including the different r
 
 | Concept | Description |
 | -- | -- |
+| User    | Users perform administrative actions on the server              |
 | Agent   | Agents represent SIP endpoints such as softphones and IP phones |
 | Domain  | Enables the creation of isolated groups of Agents               |
 | Peer    | Similar to Agents but without Domain boundaries                 |
