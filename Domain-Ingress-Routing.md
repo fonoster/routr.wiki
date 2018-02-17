@@ -5,7 +5,6 @@ The process of receiving a call from PSTN to a domain is known in **Sip I/O** as
   kind: Gateway
   metadata:
     name: Plain Old Phone Service Provider
-    ref: GW0001
   spec:
     regService:
       host: sip.provider.net
@@ -24,8 +23,7 @@ Please examine the following example:
 - apiVersion: v1draft1
   kind: DID
   metadata:
-    ref: DID0001
-    gwRef: GW0001
+    gwRef: dd50baa4
     geoInfo:
       city: Columbus, GA
       country: USA
