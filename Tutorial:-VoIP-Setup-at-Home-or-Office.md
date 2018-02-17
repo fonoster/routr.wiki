@@ -42,7 +42,6 @@ To configure the Gateway you must consult your sip provider and obtain the crede
   kind: Gateway
   metadata:
     name: Provider Inc
-    ref:  GW0001
   spec:
     regService:
       host: sip.provider.net
@@ -60,8 +59,7 @@ To configure your DID or virtual number, you must open and edit the file `config
 - apiVersion: v1draft1
   kind: DID
   metadata:
-    ref: DID0001
-    gwRef: GW0001
+    gwRef: gweef506
     geoInfo:
       city: Columbus, GA
       country: USA
@@ -86,7 +84,7 @@ To configure your DID or virtual number, you must open and edit the file `config
       domainUri: sip.local
       egressPolicy:
         rule: .*
-        didRef: DID0001
+        didRef: dd50baa4
 ```
 
 ### Creating the Agents
