@@ -24,7 +24,7 @@
 
 - Digest SIP User Authentication
 - Domain Access Control List (DACL)
-- RESTful service secure with TLS and JWT tokens
+- RESTful service secured with TLS and JWT tokens
 
 **Other**
 
