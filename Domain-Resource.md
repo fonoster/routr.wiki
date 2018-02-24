@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | apiVersion | Indicates the version of the resource (Not yet implemented)| Yes |
 | kind | Defines the type of resource | Yes | 
-| metadata.name | Friendly name for the SIP domain | No |
+| metadata.name | Friendly name for the SIP domain | Yes |
 | spec.context.domainUri | Domain URI. FQDN is recomended | Yes |
 | spec.context.egressPolicy.rule | Regular expression indicating when a call will be routed via $spec.context.egressPolicy.didRef | No |
 | spec.context.egressPolicy.didRef | Reference to the DID that will route the clal | No |
