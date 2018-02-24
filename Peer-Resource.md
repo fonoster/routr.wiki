@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | apiVersion | Indicates the version of the resource (Not yet implemented) | Yes |
 | kind | Defines the type of resource | Yes | 
-| metadata.name | Friendly name for the SIP device | No |
+| metadata.name | Friendly name for the SIP device | Yes |
 | spec.credentials.username | Peer's credential username | Yes |
 | spec.credentials.secret | Peer's credential secret | Yes |
 | spec.device | When set it will be used by the location service  | No |
