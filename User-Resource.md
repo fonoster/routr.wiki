@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | apiVersion | Indicates the version of the resource (Not yet implemented)| Yes |
 | kind | Defines the type of resource | Yes | 
-| metadata.name | Friendly name for the User device | No |
+| metadata.name | Friendly name for the User device | Yes |
 | spec.credentials.username | User's credential username | Yes |
 | spec.credentials.secret | User's  credential secret | Yes |
 
