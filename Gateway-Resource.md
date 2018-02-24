@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | apiVersion | Indicates the version of the resource (Not yet implemented)| Yes |
 | kind | Defines the type of resource | Yes | 
-| metadata.name | Friendly name for the SIP device | No |
+| metadata.name | Friendly name for the SIP device | Yes |
 | metadata.ref | Reference to this resource | Yes |
 | spec.regService.credentials.username | Gateway username | Yes |
 | spec.regService.credentials.secret |  Gateway secret  | Yes |
