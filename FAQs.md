@@ -47,5 +47,5 @@ keytool -genkey -keyalg RSA \
 -ext SAN=dns:your.domain.com,dns:localhost,ip:127.0.0.1
 ```
 
-> Remember to place the certificate in the `etc/certs`
+> Remember to place the certificate in the `etc/certs` folder
 
