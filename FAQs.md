@@ -30,7 +30,9 @@ $ redis-cli set 5aa69ead8fd6861d92385bac
 
 ## 2. How can I use `sipioctl` from a remote host?
 
-By default Sip I/O installs a certificate that only allows for connection using the `localhost` or `127.0.0.1`. To use `sipioctl` tool from a remote host you must regenerate the certificate and update the `spec.restService` section of the `config.yml`.
+By default Sip I/O installs a certificate that only allows for connections using the `localhost` or `127.0.0.1`. To use `sipioctl` tool from a remote host, you must generate a certificate that accepts connections to the desired domain name or ip and update the `spec.restService` section of the `config.yml`.
+
+Here is an example using a self-signed certificate(usually enough).
 
 ```bash
 keytool -genkey -keyalg RSA \
@@ -44,4 +46,6 @@ keytool -genkey -keyalg RSA \
 -dname "CN=domain.com, OU=OSS, O=Your Company Inc, L=Sanford, ST=NC, C=US" \
 -ext SAN=dns:your.domain.com,dns:localhost,ip:127.0.0.1
 ```
+
+> Remember to place the certificate in the `etc/certs`
 
