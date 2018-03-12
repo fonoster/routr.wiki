@@ -23,7 +23,7 @@ Finally, search and change the old password and update your document using `redi
 
 ```
 $ redis-cli set 5aa69ead8fd6861d92385bac
-"{\"apiVersion\":\"v1draft1\",\"kind\":\"User\",\"metadata\":{\"name\":\"Ctl\",\"ref\":\"5aa69ead8fd6861d92385bac\"},\"spec\":{\"credentials\":{\"username\":\"admin\",\"secret\":\"secrepassword\"}}}"
+"{\"apiVersion\":\"v1draft1\",\"kind\":\"User\",\"metadata\":{\"name\":\"Ctl\",\"ref\":\"5aa69ead8fd6861d92385bac\"},\"spec\":{\"credentials\":{\"username\":\"admin\",\"secret\":\"newpass\"}}}"
 ```
 
 > A new token will be issued after your next login with `sipioctl`
