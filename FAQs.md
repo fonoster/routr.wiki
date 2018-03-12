@@ -2,7 +2,7 @@
 
 Here is a list of common questions we get.
 
-**1. How do I change the server's password?**
+## 1. How do I change the server's password?
 
 If you are using the `files_data_provider` then you must change the password in the `users.yml` file. For the `redis_data_provider` follow this steps:
 
@@ -27,3 +27,21 @@ $ redis-cli set 5aa69ead8fd6861d92385bac
 ```
 
 > A new token will be issued after your next login with `sipioctl`
+
+## 2. How can I use `sipioctl` from a remote host?
+
+By default Sip I/O installs a certificate that only allows for connection using the `localhost` or `127.0.0.1`. To use `sipioctl` tool from a remote host you must regenerate the certificate and update the `spec.restService` section of the `config.yml`.
+
+```bash
+keytool -genkey -keyalg RSA \
+-noprompt \
+-alias sipio \
+-keystore api-cert.jks \
+-storepass changeit \
+-keypass changeit \
+-validity 365 \
+-keysize 2048 \
+-dname "CN=domain.com, OU=OSS, O=Your Company Inc, L=Sanford, ST=NC, C=US" \
+-ext SAN=dns:your.domain.com,dns:localhost,ip:127.0.0.1
+```
+
