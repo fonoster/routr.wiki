@@ -12,3 +12,4 @@
 * [[Control Tool Cheatsheet]]
 * [[Tutorial: VoIP Setup at Home or Office]]
 * [[Tutorial: Sip I/O as Asterisk frontend]]
+* [[FAQs]]
