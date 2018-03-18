@@ -13,9 +13,9 @@
 | spec.addressInfo.[*] | Custom tag with the did information | No | 
 | spec.accessControlList.deny.[*] | Deny incoming traffic from network list | No | 
 | spec.accessControlList.allow.[*] | Allow incoming traffic from network list | No | 
-| spec.restService.unsecured | Disabled https for restful calls. Default is `false` | No |
 | spec.restService.bindAddr | Restful service listening address | No |
 | spec.restService.port | Restful service port. Defaults to 4567 | No |
+| spec.restService.unsecured | Disabled https for restful calls. Default is `false` | No |
 | spec.restService.keyStore | Path to keyStore | No |
 | spec.restService.trueStore | Path to trueStore | No |
 | spec.restService.keyStorePassword | Password for keyStore | No |
