@@ -10,8 +10,8 @@
 - Call Forking
 - Multi-Tenancy/Multi-Domain
 - Access to the PSTN Using SIP Gateways
-- Transport: TCP, UDP, TLS, Websocket
-- Data Sources: Redis, Restul API, Files 
+- Transport: TCP, UDP, TLS, WebSocket
+- Data Sources: Redis, Restful API, Files 
 - Security
   - Digest SIP User Authentication
   - Domain Access Control List (DACL)
