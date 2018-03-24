@@ -10,7 +10,6 @@ Run environment variables are used in the entry point script to render configura
 - SIPIO_DS_PARAMETERS
 - SIPIO_CONFIG_PATH
 - SIPIO_SALT
-- SIPIO_EXTERN_ADDR
 
 ## Running with Docker
 
