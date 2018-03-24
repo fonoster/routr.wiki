@@ -25,7 +25,7 @@ This tutorial assumes the following:
 - If using a hardware phone, this can reach Asterisk and Sip I/O and the other way around
 - You have a fresh installation of Sip I/O and Asterisk
 
-> Checkout the guide [[Installing and Running the Server]] to install **Sip I/O** server.
+> Before starting the guide follow the [[Installation instructions]] to install **Sip I/O** server.
 
 ## Configuration Overview
 
