@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Installing and Running the Server]]
+* [[Installation Instructions]]
 * [[Running on Docker]]
 * [[Configuration Files]]
 * [[Intra-Domain Routing]]
