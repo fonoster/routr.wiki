@@ -25,13 +25,13 @@ This tutorial assumes the following:
 
 - Two SIP phones connected to the same LAN
 - A fresh installation of Sip I/O
-- SIP provider such as `voip.ms` or `didlogic.com`
+- SIP providers such as `voip.ms` or `didlogic.com`
 
-Checkout the guide [[Installing and Running the Server]] to install **Sip I/O** server.
+Check out the guide [[Installing and Running the Server]] to install **Sip I/O** server.
 
 ## Setting up the Server
 
-A set of sample configuration conveting this scenario, can be found at [basic sample files](https://github.com/fonoster/sipio/tree/master/config/samples/basic_setup). You might overwrite the files in the `config` folder if you wish to skip this section.
+A set of sample configuration converting this scenario can be found at [basic sample files](https://github.com/fonoster/sipio/tree/master/config/samples/basic_setup). You might overwrite the files in the `config` folder if you wish to skip this section.
 
 ### Configuring the Gateway
 
@@ -53,7 +53,7 @@ To configure the Gateway you must consult your sip provider and obtain the crede
 
 ### Configuring the DID
 
-To configure your DID or virtual number, you must open and edit the file `config/dids.yml`. Notice in the example below, how your reference the Gateway by using the field `metadata.geRef`. The key field while configuring DIDs are `spec.location.telUrl` and `spec.location.aorLink`. Keep in mind that the number in `spec.location.telUrl` must be formated exactly as sent by the provider. 
+To configure your DID or virtual number, you must open and edit the file `config/dids.yml`. Notice in the example below, how your reference the Gateway by using the field `metadata.geRef`. The key field while configuring DIDs are `spec.location.telUrl` and `spec.location.aorLink`. Keep in mind that the value in `spec.location.telUrl` must be formatted exactly as sent by the provider. 
 
 ```yml
 - apiVersion: v1draft1
@@ -72,7 +72,7 @@ To configure your DID or virtual number, you must open and edit the file `config
 
 ### Creating a new Domain and EgressPolicy
 
-**Sip I/O** is a Domain centric Sip Server. A Domain is use to group several Agents in the same context. The Domain URI can be an arbitrary name but we recommend using a fully qualified domain name (FQDN). You will also need to setup and *EgressPolicy* to allow calls outside the Domain. Here is how the `config/domains.yml` file needs to look like:
+**Sip I/O** is a Domain centric Sip Server. A Domain is used to group several Agents in the same context. The Domain URI can be an arbitrary name but we recommend using a fully qualified domain name (FQDN). You will also need to setup and *EgressPolicy* to allow calls outside the Domain. Here is how the file `config/domains.yml` needs to look like:
 
 ```yml
 - apiVersion: v1draft1
@@ -114,12 +114,12 @@ Pay close attention to the credentials block since it contains the username and 
     domains: [sip.local]
 ```
 
-To verify your configuration, please start the server by issuing the command `./sipio`. Then, in a seprate window use the following commands:
+To verify your configuration, please start the server by issuing the command `./sipio`. Then, in a separate window use the following commands:
 
-- `./sipioctl -- get gateway`
-- `./sipioctl -- get did`
-- `./sipioctl -- get domain`
-- `./sipioctl -- get agents`
+- `./sipioctl get gateway`
+- `./sipioctl get did`
+- `./sipioctl get domain`
+- `./sipioctl get agents`
 
 Your output should be as follows:
 
