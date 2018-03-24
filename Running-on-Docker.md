@@ -33,10 +33,20 @@ docker run -it \
 
 ## Running with docker-compose
 
-**Pull the image**
+Example of compose file:
 
-```bash
-docker-compose pull
+```
+...
+    image: fonoster/sipio:latest
+    environment:
+      - SIPIO_EXTERN_ADDR=${SIPIO_EXTERN_ADDR}
+    ports:
+      - '5060:5060'
+      - '5060:5060/udp'
+      - '5061:5061'
+      - '5062:5062'
+      - '5063:5063'
+      - '4567:4567'
 ```
 
 **To run:**
