@@ -27,7 +27,7 @@ This tutorial assumes the following:
 - A fresh installation of Sip I/O
 - SIP providers such as `voip.ms` or `didlogic.com`
 
-Before starting the guide follow the [[Installation instructions]] to install **Sip I/O** server.
+> Before starting the guide follow the [[Installation instructions]] to install **Sip I/O** server.
 
 ## Setting up the Server
 
