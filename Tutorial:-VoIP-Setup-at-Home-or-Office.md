@@ -38,7 +38,7 @@ A set of sample configuration converting this scenario can be found at [basic sa
 To configure the Gateway you must consult your sip provider and obtain the credentials and `registration host`. The key fields for the configuration are `metadata.ref`, `spec.regService.host` and `spec.regService.credentials`. Here is an example:
 
 ```yml
-- API version: v1draft1
+- apiVersion: v1draft1
   kind: Gateway
   metadata:
     name: Provider Inc
