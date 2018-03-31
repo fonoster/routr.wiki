@@ -1,12 +1,13 @@
-## Requirements
-
-- Java 1.8 +
-
-> You will also need Gradle and NPM if you wish to build from source 
-
 ## Download Binaries
 
-Get the binaries as [tar.gz](https://github.com/fonoster/sipio/releases/download/1.0.0-M5/sipio.1.0.0-M5.tar.gz) or [zip](https://github.com/fonoster/sipio/releases/download/1.0.0-M5/sipio.1.0.0-M5.zip).
+There are no special requirements to install the server. Just download, decompress, and move the folder to a location of your choice.
+
+| Platform | Download |
+| -- | -- |
+| Linux | [tar.gz](https://github.com/fonoster/sipio/releases/download/1.0.0-M5/sipio-1.0.0-M5_linux-x64_bin.tar.gz) |  
+| macOS | [tar.gz](https://github.com/fonoster/sipio/releases/download/1.0.0-M5/sipio-1.0.0-M5_osx-x64_bin.tar.gz) |  
+| Windows | [tar.gz](https://github.com/fonoster/sipio/releases/download/1.0.0-M5/sipio-1.0.0-M5_windows-x64_bin.tar.gz), [zip](https://github.com/fonoster/sipio/releases/download/1.0.0-M5/sipio-1.0.0-M5_windows-x64_bin.zip) |  
+| Docker | [img](https://hub.docker.com/r/fonoster/sipio/) |  
 
 ## Or Build from Source
 
@@ -17,9 +18,11 @@ npm i
 npm run pack
 ```
 
+> Building from source requires of Java 1.8+, Gradle, and NPM
+
 ## Running the Server
 
-To start the server just run the `./sipio` script at the root of this 
+To start the server just run the script `./sipio` at the root of this 
 project. Your output will look similar to this:
 
 ```bash
