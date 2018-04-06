@@ -14,12 +14,13 @@ Perhaps the easiest way to create a valid certificate for **Sip I/O** is using a
 keytool -genkey -keyalg RSA \
  -noprompt \
  -alias ocean \
- -keystore keystore.jks \
- -storepass password \
- -keypass password \
+ -keystore domain-certs.jks \
+ -storepass changeit \
+ -keypass changeit \
  -validity 365 \
  -keysize 2048 \
- -dname "CN=sip.ocean.com, OU=OSS, O=Ocean Inc, L=Sanford, ST=NC, C=US"
+ -dname "CN=domain.com, OU=OSS, O=Your Company Inc, L=Sanford, ST=NC, C=US" \
+ -ext SAN=dns:your.domain.com,dns:localhost,ip:127.0.0.1
 ```
 
 Remember to adjust the values to match your project's information.
