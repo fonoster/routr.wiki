@@ -13,7 +13,7 @@ Perhaps the easiest way to create a valid certificate for **Sip I/O** is using a
 ```bash
 keytool -genkey -keyalg RSA \
  -noprompt \
- -alias ocean \
+ -alias sipio \
  -keystore domain-certs.jks \
  -storepass changeit \
  -keypass changeit \
@@ -34,15 +34,15 @@ The recommended way to create a valid certificate for **Sip I/O** is using the f
 **1. Create keys**
 
 ```bash
-certbot certonly --standalone -d ocean.com --email admin@ocean.com
+certbot certonly --standalone -d domain.com --email admin@domain.com
 ```
 
-Change to the directory where the certificates were created(probably /etc/letsencrypt/live/ocean.com).
+Change to the directory where the certificates were created(probably /etc/letsencrypt/live/domain.com).
 
 **2. Create a PKCS12 file containing full chain and private key**
 
 ```bash
-openssl pkcs12 -export -in fullchain.pem -inkey privkey.pem -out pkcs.p12 -name keystore.jks
+openssl pkcs12 -export -in fullchain.pem -inkey privkey.pem -out pkcs.p12 -name domains-cert.jks
 ```
 
 Please make note of the password since you will need it in the following step and also for your settings in **Sip I/O**.
@@ -50,7 +50,7 @@ Please make note of the password since you will need it in the following step an
 **3. Convert PKCS12 to Keystore**
 
 ```bash
-keytool -importkeystore -srckeystore keystore.pkcs12 -srcstoretype PKCS12 -destkeystore keystore.jks
+keytool -importkeystore -srckeystore keystore.pkcs12 -srcstoretype PKCS12 -destkeystore domains-cert.jks
 ```
 
 ## Installing the Certificate in Sip I/O
