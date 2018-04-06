@@ -63,10 +63,10 @@ metadata:
   userAgent: Sip I/O v1.0
 spec:
   securityContext:
-    keyStore: etc/certs/keystore.jks
-    trustStore: etc/certs/keystore.jks
-    keyStorePassword: 'password'
-    trustStorePassword: 'password'
+    keyStore: etc/certs/domains-cert.jks
+    trustStore: etc/certs/domains-cert.jks
+    keyStorePassword: 'changeit'
+    trustStorePassword: 'changeit'
     keyStoreType: 'jks'
     debugging: true                  # Enabled debug only for testing
   transport:
