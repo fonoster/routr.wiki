@@ -15,7 +15,7 @@
 **Configuration Example**
 
 ```yaml
-# Peers and Agents can register in Sip I/O location service
+# Peers and Agents can register on Sip I/O location service
 - apiVersion: v1draft1
   kind: Peer
   metadata:
@@ -28,4 +28,4 @@
     contactAddr: '192.168.1.2:6060' 
 ```
 
-This peer can be reached by using `ast@astserver`.
+This peer can be reached using `ast@astserver`.
