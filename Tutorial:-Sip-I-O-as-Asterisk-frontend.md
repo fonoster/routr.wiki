@@ -68,7 +68,39 @@ You can verify that your device registered correctly with **Sip I/O** by running
 
 ## Configuring Asterisk
 
-The first thing we need to configure is the `sip.conf`. Backup your configuration and edit the file to reflect the following:
+**Using PJSIP**
+
+Backup your `pjsip.conf` and `pjsip_wizard.conf`. Update your pjsip.conf with the following:
+
+```
+[transport-tcp]
+type=transport
+protocol=tcp
+bind=0.0.0.0:6060
+```
+
+Then, in your pjsip_wizard.conf:
+
+```
+[sipio]
+type = wizard
+sends_auth = yes
+sends_registrations = yes
+remote_hosts = 192.168.1.2
+outbound_auth/username = ast
+outbound_auth/password = 1234
+registration/retry_interval = 10
+registration/expiration = 900
+endpoint/allow = ulaw
+endpoint/allow = alaw
+endpoint/allow = opus
+endpoint/context = default
+transport = transport-tcp
+```
+
+**Using the "old" Chan SIP**
+
+First backup your `sip.conf`. Then, replace your configuration and edit the file to reflect the following:
 
 ```
 [general]
@@ -76,6 +108,8 @@ udpbindaddr=0.0.0.0:6060
 context=default
 register => ast:1234@192.168.1.2:5060/1001    ; This information must match the credentials in `config/peers.yml`
 ```
+
+**Configuring the Dialplan**
 
 We are going to use a very simple dialplan to play a sound file. Again, make a backup of your configuration and replace its content with this:
 
