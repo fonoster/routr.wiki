@@ -25,11 +25,10 @@
     name: DID Logic, Inc
     ref:  GW0001
   spec:
-    regService:
-      credentials:
-        username: '96170'
-        secret: TH9BTbsQcsEpdgpa
-      host: sip.didlogic.net
-      transport: udp
-      registries: [sip.nyc.didlogic.net]
+    credentials:
+      username: 'user'
+      secret: changeit
+    host: sip.didlogic.net
+    transport: udp
+    registries: [sip.nyc.didlogic.net]
 ```
