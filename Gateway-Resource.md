@@ -25,10 +25,10 @@
     name: DID Logic, Inc
     ref:  GW0001
   spec:
-    credentials:
-      username: 'user'
-      secret: changeit
     host: sip.didlogic.net
     transport: udp
     registries: [sip.nyc.didlogic.net]
+    credentials:
+      username: 'user'
+      secret: changeit
 ```
