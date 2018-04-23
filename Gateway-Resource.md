@@ -8,11 +8,11 @@
 | kind | Defines the type of resource | Yes | 
 | metadata.name | Friendly name for the SIP device | Yes |
 | metadata.ref | Reference to this resource | Yes |
-| spec.regService.credentials.username | Gateway username | Yes |
-| spec.regService.credentials.secret |  Gateway secret  | Yes |
-| spec.regService.host | Gateway host | Yes |
-| spec.regService.transport | Protocol for signaling | No |
-| spec.regService.registries.[*] | Additional registries for ingress calls | No |
+| spec.credentials.username | Gateway username | Yes |
+| spec.credentials.secret |  Gateway secret  | Yes |
+| spec.host | Gateway host | Yes |
+| spec.transport | Protocol for signaling | No |
+| spec.registries.[*] | Additional registries for ingress calls | No |
 
 **Configuration Example**
 
