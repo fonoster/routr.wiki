@@ -11,7 +11,7 @@
 | spec.credentials.username | Gateway username | Yes |
 | spec.credentials.secret |  Gateway secret  | Yes |
 | spec.host | Gateway host | Yes |
-| spec.transport | Protocol for signaling | No |
+| spec.transport | Transport protocol | Yes |
 | spec.registries.[*] | Additional registries for ingress calls | No |
 
 **Configuration Example**
