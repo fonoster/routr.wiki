@@ -39,7 +39,7 @@
 **Configuration Example**
 
 ```yaml
-apiVersion: v1draft1
+apiVersion: v1beta1
 metadata:
   userAgent: Sip I/O v1.0
 spec:
