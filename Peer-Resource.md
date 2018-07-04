@@ -16,7 +16,7 @@
 
 ```yaml
 # Peers and Agents can register on Sip I/O location service
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: Peer
   metadata:
     name: Asterisk (Media Server)
