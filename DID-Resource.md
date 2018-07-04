@@ -17,7 +17,7 @@
 **Configuration Example**
 
 ```yaml
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: DID
   metadata:
     ref: DID0001
@@ -29,5 +29,5 @@
   spec:
     location:
       telUrl: 'tel:17066041487'
-      aorLink: 'sip:john@sip.ocean.com'
+      aorLink: 'sip:john@sip.local'
 ```
