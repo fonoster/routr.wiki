@@ -23,13 +23,13 @@
 **Configuration Example**
 
 ```yaml
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: Domain
   metadata:
-    name: Ocean Central Office
+    name: Local Server
   spec:
     context:
-      domainUri: sip.ocean.com
+      domainUri: sip.local
       egressPolicy:
         rule: .*
         didRef: DID0001
