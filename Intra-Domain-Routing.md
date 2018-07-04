@@ -32,7 +32,7 @@ The following yaml configuration shows a simple setup, involving one Domain and 
 *Agents configuration*
 
 ```yaml
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: Agent
   metadata:
     name: John Doe
