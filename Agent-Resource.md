@@ -23,5 +23,5 @@
     credentials:
       username: john
       secret: '1234'
-    domains: [sip.ocean.com]
+    domains: [sip.local]
 ```
