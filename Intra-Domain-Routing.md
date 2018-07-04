@@ -20,13 +20,13 @@ The following yaml configuration shows a simple setup, involving one Domain and 
 *Domain configuration*
 
 ```yaml
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: Domain
   metadata:
-    name: Ocean Central Office
+    name: Local Office
   spec:
     context:
-      domainUri: sip.ocean.com
+      domainUri: sip.local
 ```
 
 *Agents configuration*
@@ -40,16 +40,16 @@ The following yaml configuration shows a simple setup, involving one Domain and 
     credentials:
       username: john
       secret: '1234'
-    domains: [sip.ocean.com]
+    domains: [sip.local]
 - kind: Agent
-  apiVersion: v1draft1
+  apiVersion: v1beta1
   metadata:
     name: Janie Doe
   spec:
     credentials:
       username: janie
       secret: '1234'
-    domains: [sip.ocean.com]
+    domains: [sip.local]
 ```
 
 And voila! That's all the configuration you need for intra-domain communication. For calls outside the domain, see [[Domain Egress Routing]] and to receive calls from the PSTN check [[Domain Ingress Routing]]
