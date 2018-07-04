@@ -1,7 +1,7 @@
 The process of receiving a call from PSTN to a domain is known in **Sip I/O** as _Domain Ingress Routing(DIR)_ and it is done using Gateway. Gateways are defined in the yaml file `config/gateways.yml`. The following example shows a typical Gateway configuration. 
 
 ```yaml
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: Gateway
   metadata:
     name: Plain Old Phone Service Provider
@@ -20,7 +20,7 @@ You also need to define DIDs. Incoming calls from a DID will be routed to an exi
 Please examine the following example:
 
 ```yaml
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: DID
   metadata:
     gwRef: dd50baa4
@@ -31,7 +31,7 @@ Please examine the following example:
   spec:
     location:
       telUri: 'tel:17066041487'
-      aorLink: 'sip:john@sip.ny.ocean.com'      # This is the sip uri of an agent that is spected to be logged in
+      aorLink: 'sip:john@sip.local'      # This is the sip uri of an agent that is spected to be logged in
 ```
 
 Easy right? Any incoming call from this Gateway and DID will be routed to "Jhon Doe" @ Ocean New York.
