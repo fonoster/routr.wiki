@@ -19,15 +19,14 @@
 ```yaml
 # Use gateway to register with a Sip Gateways or SBCs and send
 # or receive calls from the PSTN
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: Gateway
   metadata:
-    name: DID Logic, Inc
+    name: Provider, Inc
     ref:  GW0001
   spec:
-    host: sip.didlogic.net
-    transport: udp
-    registries: [sip.nyc.didlogic.net]
+    host: sip.provider.com
+    transport: tcp
     credentials:
       username: 'user'
       secret: changeit
