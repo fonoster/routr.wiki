@@ -15,7 +15,7 @@
 
 ```yaml
 # Peers and Agents can register in Sip I/O location service
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: Agent
   metadata:
     name: John Doe
