@@ -9,7 +9,7 @@
 | metadata.name | Friendly name for the SIP domain | Yes |
 | spec.context.domainUri | Domain URI. FQDN is recomended | Yes |
 | spec.context.egressPolicy.rule | Regular expression indicating when a call will be routed via $spec.context.egressPolicy.didRef | No |
-| spec.context.egressPolicy.didRef | Reference to the DID that will route the clal | No |
+| spec.context.egressPolicy.didRef | Reference to the DID that will route the call | No |
 | spec.context.accessControlList.allow[*] | Traffic allow for Network in list | No |
 | spec.context.accessControlList.deny[*] | Traffic disabled for Network in list| No |
 
