@@ -36,7 +36,7 @@ The first file we will examine and change is `config/peers.yml`. Make note of th
 `config/peers.yml`
 
 ```yml
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: Peer
   metadata:
     name: Asterisk PBX
