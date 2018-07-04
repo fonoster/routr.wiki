@@ -38,7 +38,7 @@ A set of sample configuration converting this scenario can be found at [basic sa
 To configure the Gateway you must consult your sip provider and obtain the credentials and `registration host`. The key fields for the configuration are `metadata.ref`, `spec.regService.host` and `spec.regService.credentials`. Here is an example:
 
 ```yml
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: Gateway
   metadata:
     name: Provider Inc
@@ -56,7 +56,7 @@ To configure the Gateway you must consult your sip provider and obtain the crede
 To configure your DID or virtual number, you must open and edit the file `config/dids.yml`. Notice in the example below, how your reference the Gateway by using the field `metadata.geRef`. The key field while configuring DIDs are `spec.location.telUrl` and `spec.location.aorLink`. Keep in mind that the value in `spec.location.telUrl` must be formatted exactly as sent by the provider. 
 
 ```yml
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: DID
   metadata:
     gwRef: gweef506
@@ -75,10 +75,10 @@ To configure your DID or virtual number, you must open and edit the file `config
 **Sip I/O** is a Domain centric Sip Server. A Domain is used to group several Agents in the same context. The Domain URI can be an arbitrary name but we recommend using a fully qualified domain name (FQDN). You will also need to setup and *EgressPolicy* to allow calls outside the Domain. Here is how the file `config/domains.yml` needs to look like:
 
 ```yml
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: Domain
   metadata:
-    name: My Home or Office Setup
+    name: Local Office
   spec:
     context:
       domainUri: sip.local
@@ -94,7 +94,7 @@ We will now create the Agents `1001` and `1002`. Keep in mind that field `spec.c
 Pay close attention to the credentials block since it contains the username and secret for both Agents.
 
 ```yml
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: Agent
   metadata:
     name: John Doe
@@ -103,7 +103,7 @@ Pay close attention to the credentials block since it contains the username and 
       username: '1001'
       secret: '1234'
     domains: [sip.local]
-- apiVersion: v1draft1
+- apiVersion: v1beta1
   kind: Agent
   metadata:
     name: Janie Doe
@@ -114,7 +114,7 @@ Pay close attention to the credentials block since it contains the username and 
     domains: [sip.local]
 ```
 
-To verify your configuration, please start the server by issuing the command `./sipio`. Then, in a separate window use the following commands:
+To verify your configuration, start the server by issuing the command `./sipio`. In a separate window use the following commands:
 
 - `./sipioctl get gateway`
 - `./sipioctl get did`
